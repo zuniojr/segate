@@ -1,25 +1,28 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import Nav from "../components/Nav.astro";
-import Hero from "../components/Hero.astro";
-import About from "../components/About.astro";
-import Solutions from "../components/Solutions.astro";
-import Features from "../components/Features.astro";
-import CtaBanner from "../components/CtaBanner.astro";
-import Footer from "../components/Footer.astro";
-import FloatingCTA from "../components/FloatingCTA.astro";
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Solutions from '../components/Solutions.astro';
+import Features from '../components/Features.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import Footer from '../components/Footer.astro';
+import FloatingCTA from '../components/FloatingCTA.astro';
 ---
 
 <Layout
-  title="SEGAT Radiocomunicação | Conectando, Protegendo e Aproximando"
-  description="A SEGAT Radiocomunicação oferece soluções profissionais em radiocomunicação: rádios comunicadores, repetidoras, manutenção e consultoria técnica. Comunicação eficiente e segura."
+  title="SEGAT Radiocomunicação | Comunicação que garante resultados"
+  description="Soluções completas em radiocomunicação para empresas que não podem parar. Rádios comunicadores, repetidoras, locação, manutenção e suporte especializado."
+  activePath="/"
 >
-  <Nav slot="nav" />
+  <Nav slot="nav" activePath="/" />
+  
   <Hero />
   <About />
   <Solutions />
   <Features />
   <CtaBanner />
+
   <Footer slot="footer" />
   <FloatingCTA />
 </Layout>

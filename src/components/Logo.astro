@@ -1,0 +1,152 @@
+---
+interface Props {
+  variant?: 'full' | 'icon' | 'white';
+  height?: number;
+  class?: string;
+}
+
+const { variant = 'full', height = 38, class: className = '' } = Astro.props;
+---
+
+<div class={`segat-logo-wrap ${className}`}>
+  <!-- Hexagonal S Vector Mark -->
+  <svg class="segat-logo-icon" style={`height: ${height}px; width: auto;`} viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="segatBlueGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#3388FF" />
+        <stop offset="100%" stop-color="#0066FF" />
+      </linearGradient>
+      <linearGradient id="segatBlueGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0052CC" />
+        <stop offset="100%" stop-color="#00388F" />
+      </linearGradient>
+      <linearGradient id="segatBlueAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#0066FF" />
+        <stop offset="100%" stop-color="#479BFF" />
+      </linearGradient>
+    </defs>
+    
+    <!-- Top ribbon of S -->
+    <path 
+      d="M50 4 L88 26 L88 50 L64 36 L64 28 L50 20 L26 34 L26 50 L12 42 L12 26 Z" 
+      fill="url(#segatBlueGradLight)" 
+    />
+    <path 
+      d="M50 4 L88 26 L64 36 L50 28 L26 42 L26 34 L50 20 Z" 
+      fill="url(#segatBlueAccent)" 
+    />
+    <!-- Center connecting bridge / diagonal -->
+    <path 
+      d="M26 42 L64 36 L64 62 L38 78 L26 71 Z" 
+      fill="url(#segatBlueGradDark)" 
+    />
+    <!-- Bottom ribbon of S -->
+    <path 
+      d="M50 116 L12 94 L12 70 L36 84 L36 92 L50 100 L74 86 L74 70 L88 78 L88 94 Z" 
+      fill="url(#segatBlueGradLight)" 
+    />
+    <path 
+      d="M50 116 L12 94 L36 84 L50 92 L74 78 L74 86 L50 100 Z" 
+      fill="url(#segatBlueAccent)" 
+    />
+    <path 
+      d="M74 78 L36 84 L36 58 L62 42 L74 49 Z" 
+      fill="url(#segatBlueGradLight)" 
+    />
+  </svg>
+
+  {variant === 'full' && (
+    <div class="segat-logo-typography">
+      <div class="segat-wordmark">
+        <span class="char-s">S</span>
+        <span class="char-e">E</span>
+        <span class="char-g">G</span>
+        <span class="char-a">
+          A
+          <span class="char-a-triangle"></span>
+        </span>
+        <span class="char-t">T</span>
+      </div>
+      <div class="segat-subtitle">
+        RADIOCOMUNICAÇÃO
+      </div>
+    </div>
+  )}
+</div>
+
+<style>
+.segat-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  text-decoration: none;
+  user-select: none;
+}
+
+.segat-logo-icon {
+  flex-shrink: 0;
+  display: block;
+  filter: drop-shadow(0 2px 10px rgba(0, 102, 255, 0.4));
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.segat-logo-wrap:hover .segat-logo-icon {
+  transform: scale(1.04);
+  filter: drop-shadow(0 4px 16px rgba(0, 102, 255, 0.6));
+}
+
+.segat-logo-typography {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1;
+}
+
+.segat-wordmark {
+  font-family: 'Sora', sans-serif;
+  font-weight: 800;
+  font-size: 1.45rem;
+  letter-spacing: 5px;
+  color: #FFFFFF;
+  display: flex;
+  align-items: baseline;
+  line-height: 1;
+}
+
+.char-a {
+  position: relative;
+  display: inline-block;
+}
+.char-a-triangle {
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 3.5px solid transparent;
+  border-right: 3.5px solid transparent;
+  border-bottom: 6px solid #0066FF;
+}
+
+.segat-subtitle {
+  font-family: 'Sora', sans-serif;
+  font-weight: 600;
+  font-size: 0.44rem;
+  letter-spacing: 5.5px;
+  color: #0066FF;
+  margin-top: 4px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .segat-wordmark {
+    font-size: 1.15rem;
+    letter-spacing: 3.5px;
+  }
+  .segat-subtitle {
+    font-size: 0.38rem;
+    letter-spacing: 4px;
+  }
+}
+</style>

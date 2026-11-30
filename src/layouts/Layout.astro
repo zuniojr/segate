@@ -4,12 +4,16 @@ import '../styles/global.css';
 interface Props {
   title: string;
   description: string;
-  showNav?: boolean;
-  showFooter?: boolean;
+  activePath?: string;
 }
 
-const { title, description, showNav = true, showFooter = true } = Astro.props;
-const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const { 
+  title = "SEGAT Radiocomunicação | Conectando, Protegendo e Aproximando", 
+  description = "Soluções completas em radiocomunicação para empresas que não podem parar. Equipamentos, repetidoras, locação, manutenção e suporte especializado.",
+  activePath = '/'
+} = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://segatradiocomunicacao.com.br');
 ---
 
 <!doctype html>
@@ -22,7 +26,10 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     
     <link rel="canonical" href={canonicalURL.href} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
     <!-- Open Graph -->
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
@@ -30,29 +37,33 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL.href} />
     <meta property="og:site_name" content="SEGAT Radiocomunicação" />
-    <meta property="og:image" content="https://segatradiocomunicacao.com.br/images/og-segat.png" />
+    <meta property="og:image" content="https://segatradiocomunicacao.com.br/images/hero-reference.png" />
 
-    <!-- Schema.org -->
+    <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "SEGAT Radiocomunicação",
-        "description": "Soluções profissionais em radiocomunicação. Conectando, protegendo e aproximando.",
-        "@id": "https://segatradiocomunicacao.com.br/#website",
+        "slogan": "Conectando · Protegendo · Aproximando",
+        "description": "Soluções completas em radiocomunicação para empresas que não podem parar. Venda, locação, projetos e manutenção técnica de rádios e repetidoras.",
+        "@id": "https://segatradiocomunicacao.com.br/#empresa",
         "url": "https://segatradiocomunicacao.com.br/",
-        "image": "https://segatradiocomunicacao.com.br/images/og-segat.png"
+        "image": "https://segatradiocomunicacao.com.br/images/hero-reference.png",
+        "priceRange": "$$"
       }
     </script>
   </head>
   <body>
-    {showNav && <slot name="nav" />}
-    <slot />
-    {showFooter && <slot name="footer" />}
+    <slot name="nav" />
+    <main>
+      <slot />
+    </main>
+    <slot name="footer" />
 
     <script>
-      // Scroll reveal
-      const setupReveal = () => {
+      // Scroll reveal observer
+      const initReveal = () => {
         const reveals = document.querySelectorAll('.reveal');
         const observer = new IntersectionObserver((entries) => {
           entries.forEach(entry => {
@@ -62,9 +73,11 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
             }
           });
         }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
         reveals.forEach(el => observer.observe(el));
       };
-      document.addEventListener('DOMContentLoaded', setupReveal);
+
+      document.addEventListener('DOMContentLoaded', initReveal);
     </script>
   </body>
 </html>

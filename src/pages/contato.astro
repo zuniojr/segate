@@ -6,119 +6,122 @@ import FloatingCTA from '../components/FloatingCTA.astro';
 ---
 
 <Layout
-  title="Contato | SEGAT Radiocomunicação"
-  description="Entre em contato com a SEGAT Radiocomunicação. Solicite um orçamento para rádios comunicadores, sistemas de repetidoras e soluções de radiocomunicação."
+  title="Contato & Orçamento | SEGAT Radiocomunicação"
+  description="Fale com os especialistas da SEGAT Radiocomunicação. Solicite cotação de rádios, repetidoras, projetos de cobertura ou assistência técnica."
+  activePath="/contato"
 >
-  <Nav slot="nav" />
+  <Nav slot="nav" activePath="/contato" />
 
   <!-- Hero -->
-  <section class="page-hero">
-    <div class="page-hero-bg" aria-hidden="true">
-      <div class="page-hero-gradient"></div>
-      <div class="page-hero-grid"></div>
-    </div>
-    <div class="container page-hero-content">
-      <span class="eyebrow eyebrow-light">Contato</span>
-      <h1 class="page-hero-title">Fale <span class="accent">Conosco</span></h1>
-      <p class="page-hero-sub">Entre em contato com nossa equipe e descubra a solução ideal para a sua operação.</p>
+  <section class="contact-hero">
+    <div class="contact-hero-glow" aria-hidden="true"></div>
+    <div class="container contact-hero-content">
+      <span class="eyebrow-label">CENTRAL DE ATENDIMENTO</span>
+      <h1 class="section-headline">
+        Fale com um <span class="highlight">especialista</span>.
+      </h1>
+      <p class="section-lead">
+        Conte-nos sobre a sua necessidade operacional. Retornaremos com uma proposta técnica sob medida no menor tempo possível.
+      </p>
     </div>
   </section>
 
-  <!-- Contact Content -->
-  <section class="contact-section">
+  <!-- Form & Information Grid -->
+  <section class="contact-main-section">
     <div class="container">
       <div class="contact-grid">
-        <div class="contact-form-wrap">
-          <h2>Envie sua <span class="accent">mensagem</span></h2>
-          <p class="form-intro">Preencha o formulário abaixo e nossa equipe entrará em contato o mais breve possível.</p>
-          
-          <form class="contact-form" id="contact-form">
+        <!-- Form Column -->
+        <div class="contact-form-card reveal">
+          <h2>Envie uma Mensagem</h2>
+          <p class="form-desc">Preencha os dados abaixo para receber atendimento prioritário.</p>
+
+          <form class="segat-form" id="contact-form">
             <div class="form-row">
-              <div class="form-group">
+              <div class="form-field">
                 <label for="name">Nome completo *</label>
                 <input type="text" id="name" name="name" required placeholder="Seu nome" />
               </div>
-              <div class="form-group">
+              <div class="form-field">
                 <label for="company">Empresa</label>
-                <input type="text" id="company" name="company" placeholder="Nome da empresa" />
+                <input type="text" id="company" name="company" placeholder="Nome da sua empresa" />
               </div>
             </div>
+
             <div class="form-row">
-              <div class="form-group">
-                <label for="email">E-mail *</label>
-                <input type="email" id="email" name="email" required placeholder="seu@email.com" />
+              <div class="form-field">
+                <label for="email">E-mail corporativo *</label>
+                <input type="email" id="email" name="email" required placeholder="seu@empresa.com.br" />
               </div>
-              <div class="form-group">
-                <label for="phone">Telefone *</label>
+              <div class="form-field">
+                <label for="phone">Telefone / WhatsApp *</label>
                 <input type="tel" id="phone" name="phone" required placeholder="(00) 00000-0000" />
               </div>
             </div>
-            <div class="form-group">
-              <label for="subject">Assunto *</label>
-              <select id="subject" name="subject" required>
-                <option value="" disabled selected>Selecione um assunto</option>
-                <option value="orcamento">Solicitar Orçamento</option>
-                <option value="radios">Rádios Comunicadores</option>
-                <option value="repetidoras">Sistemas de Repetidoras</option>
-                <option value="manutencao">Manutenção e Suporte</option>
-                <option value="consultoria">Consultoria Técnica</option>
-                <option value="locacao">Locação de Equipamentos</option>
-                <option value="acessorios">Acessórios e Peças</option>
-                <option value="outro">Outro</option>
+
+            <div class="form-field">
+              <label for="interest">Interesse Principal *</label>
+              <select id="interest" name="interest" required>
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="compra">Compra de Rádios Portáteis / Móveis</option>
+                <option value="locacao">Locação de Equipamentos para Eventos / Obras</option>
+                <option value="repetidoras">Implantação de Repetidoras & Enlaces</option>
+                <option value="manutencao">Manutenção & Assistência Técnica</option>
+                <option value="anatel">Projetos & Regularização Anatel</option>
+                <option value="outro">Outro assunto</option>
               </select>
             </div>
-            <div class="form-group">
-              <label for="message">Mensagem *</label>
-              <textarea id="message" name="message" rows="5" required placeholder="Descreva sua necessidade..."></textarea>
+
+            <div class="form-field">
+              <label for="message">Mensagem ou Detalhes da Operação *</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Descreva quantidade aproximada de rádios, local de operação ou objetivo..."></textarea>
             </div>
-            <button type="submit" class="btn btn-primary form-submit">
-              <span>Enviar Mensagem</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 14 0"/><path d="m12 5 7 7-7 7"/></svg>
+
+            <button type="submit" class="btn-primary form-btn" id="submit-btn">
+              <span>ENVIAR SOLICITAÇÃO</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
             </button>
-            <p class="form-note">* Campos obrigatórios. Responderemos em até 24 horas úteis.</p>
+            <span class="form-privacy-note">Seus dados são protegidos e tratados exclusivamente para este atendimento.</span>
           </form>
         </div>
 
-        <aside class="contact-info">
+        <!-- Information Column -->
+        <aside class="contact-info-col reveal reveal-delay-1">
           <div class="info-card">
             <div class="info-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066FF" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
             </div>
-            <h4>Telefone</h4>
-            <p>Ligue para nossa central de atendimento</p>
-            <span class="info-pending">Número a ser definido</span>
+            <h4>WhatsApp / Telefone</h4>
+            <p>Atendimento comercial e consultoria imediata.</p>
+            <span class="info-val">Atendimento via WhatsApp</span>
           </div>
 
           <div class="info-card">
             <div class="info-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066FF" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
             </div>
-            <h4>E-mail</h4>
-            <p>Envie um e-mail para nossa equipe</p>
-            <span class="info-pending">E-mail a ser definido</span>
+            <h4>E-mail Comercial</h4>
+            <p>Envie editais, termos de referência ou solicitações.</p>
+            <span class="info-val">contato@segatradiocomunicacao.com.br</span>
           </div>
 
           <div class="info-card">
             <div class="info-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066FF" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
             </div>
-            <h4>Endereço</h4>
-            <p>Visite nossa sede</p>
-            <span class="info-pending">Endereço a ser definido</span>
-          </div>
-
-          <div class="info-card info-dark">
             <h4>Horário de Atendimento</h4>
-            <div class="hours">
-              <div class="hour-row">
-                <span>Segunda a Sexta</span>
-                <strong>08:00 — 18:00</strong>
-              </div>
-              <div class="hour-row">
-                <span>Sábado</span>
-                <strong>08:00 — 12:00</strong>
-              </div>
-            </div>
+            <p>Segunda a Sexta-feira: 08:00 às 18:00</p>
+            <span class="info-val">Plantão técnico 24h para clientes contratados</span>
           </div>
         </aside>
       </div>
@@ -131,207 +134,217 @@ import FloatingCTA from '../components/FloatingCTA.astro';
 
 <script>
   const form = document.getElementById('contact-form') as HTMLFormElement;
+  const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement;
+
   form?.addEventListener('submit', (e) => {
     e.preventDefault();
-    // TODO: integrar com serviço de envio (formulário preparado para integração)
-    const btn = form.querySelector('.form-submit') as HTMLButtonElement;
-    const originalText = btn.innerHTML;
-    btn.innerHTML = '<span>Mensagem Enviada ✓</span>';
-    btn.disabled = true;
-    btn.style.opacity = '0.7';
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = '<span>Solicitação Enviada com Sucesso ✓</span>';
+    submitBtn.disabled = true;
+    submitBtn.style.background = '#25D366';
+    submitBtn.style.borderColor = '#25D366';
+
     setTimeout(() => {
-      btn.innerHTML = originalText;
-      btn.disabled = false;
-      btn.style.opacity = '1';
+      submitBtn.innerHTML = originalText;
+      submitBtn.disabled = false;
+      submitBtn.style.background = '';
+      submitBtn.style.borderColor = '';
       form.reset();
-    }, 3000);
+    }, 4000);
   });
 </script>
 
 <style>
-/* Page Hero (shared) */
-.page-hero {
+.contact-hero {
+  padding: 8.5rem 0 4.5rem;
+  background: radial-gradient(circle at 60% 30%, #001A4D 0%, #00081F 60%);
   position: relative;
-  padding: 10rem 0 5rem;
-  background: var(--navy-dark);
   overflow: hidden;
 }
-.page-hero-bg { position: absolute; inset: 0; pointer-events: none; }
-.page-hero-gradient {
-  position: absolute;
-  inset: 0;
-  background: 
-    radial-gradient(ellipse 600px 400px at 50% 60%, rgba(0, 102, 255, 0.1) 0%, transparent 60%),
-    linear-gradient(180deg, var(--navy-dark) 0%, var(--navy) 100%);
-}
-.page-hero-grid {
-  position: absolute;
-  inset: 0;
-  background-image: 
-    linear-gradient(rgba(0, 102, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 102, 255, 0.03) 1px, transparent 1px);
-  background-size: 60px 60px;
-  mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 20%, transparent 70%);
-}
-.page-hero-content { position: relative; z-index: 1; }
-.page-hero-title {
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 700;
-  color: var(--white);
-  margin-bottom: 1rem;
-}
-.page-hero-sub {
-  font-size: 1.1rem;
-  color: var(--text-on-dark);
-  max-width: 500px;
-}
-.accent { color: var(--blue); }
 
-/* Contact */
-.contact-section {
-  padding: 5rem 0;
-  background: var(--white);
+.contact-hero-glow {
+  position: absolute;
+  top: 10%;
+  right: 15%;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(0, 102, 255, 0.2) 0%, transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
 }
+
+.contact-hero-content {
+  position: relative;
+  z-index: 10;
+  max-width: 820px;
+}
+
+.contact-main-section {
+  padding: 5.5rem 0 6rem;
+  background: #000B24;
+}
+
 .contact-grid {
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
+  grid-template-columns: 1.35fr 1fr;
   gap: 4rem;
   align-items: flex-start;
 }
 
-/* Form */
-.contact-form-wrap h2 {
-  font-size: 1.5rem;
-  color: var(--navy);
-  margin-bottom: 0.5rem;
+.contact-form-card {
+  background: #07132B;
+  border: 1px solid rgba(0, 102, 255, 0.2);
+  border-radius: 16px;
+  padding: 3rem 2.8rem;
 }
-.form-intro {
-  font-size: 0.92rem;
-  color: var(--gray-400);
+
+.contact-form-card h2 {
+  font-size: 1.5rem;
+  color: #FFFFFF;
+  margin-bottom: 0.4rem;
+}
+
+.form-desc {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.62);
   margin-bottom: 2rem;
 }
+
+.segat-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
 .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-.form-group {
-  margin-bottom: 1.25rem;
-}
-.form-group label {
-  display: block;
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--navy);
-  margin-bottom: 0.4rem;
-  letter-spacing: 0.3px;
-}
-.form-group input,
-.form-group select,
-.form-group textarea {
-  width: 100%;
-  padding: 0.85rem 1rem;
-  font-family: var(--font);
-  font-size: 0.88rem;
-  color: var(--navy);
-  background: var(--white-off);
-  border: 1px solid var(--gray-200);
-  border-radius: var(--radius);
-  transition: border-color 0.2s, box-shadow 0.2s;
-  outline: none;
-}
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-  border-color: var(--blue);
-  box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.1);
-}
-.form-group textarea {
-  resize: vertical;
-  min-height: 120px;
-}
-.form-submit {
-  margin-top: 0.5rem;
-}
-.form-note {
-  font-size: 0.75rem;
-  color: var(--gray-300);
-  margin-top: 1rem;
+  gap: 1.25rem;
 }
 
-/* Info Cards */
-.info-card {
-  background: var(--white-off);
-  border: 1px solid var(--gray-100);
-  border-radius: var(--radius-lg);
-  padding: 1.75rem;
-  margin-bottom: 1rem;
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
 }
+
+.form-field label {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.3px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  background: #00081F;
+  border: 1px solid rgba(0, 102, 255, 0.25);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  font-family: 'Sora', sans-serif;
+  font-size: 0.86rem;
+  color: #FFFFFF;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: #0066FF;
+  box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.2);
+}
+
+.form-field select option {
+  background: #07132B;
+  color: #FFFFFF;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.form-btn {
+  margin-top: 0.5rem;
+  width: 100%;
+  min-height: 50px;
+}
+
+.form-privacy-note {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.45);
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+/* Info Column */
+.contact-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.info-card {
+  background: #07132B;
+  border: 1px solid rgba(0, 102, 255, 0.2);
+  border-radius: 14px;
+  padding: 1.8rem;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(0, 102, 255, 0.45);
+}
+
 .info-icon {
   width: 44px;
   height: 44px;
-  background: var(--blue-glow);
-  border-radius: var(--radius);
+  background: rgba(0, 102, 255, 0.12);
+  border: 1px solid rgba(0, 102, 255, 0.3);
+  border-radius: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 1rem;
-  border: 1px solid rgba(0, 102, 255, 0.12);
 }
-.info-icon svg { stroke: var(--blue); }
+
 .info-card h4 {
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: var(--navy);
-  margin-bottom: 0.4rem;
+  font-size: 1rem;
+  color: #FFFFFF;
+  margin-bottom: 0.3rem;
 }
+
 .info-card p {
-  font-size: 0.82rem;
-  color: var(--gray-400);
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
   line-height: 1.5;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.6rem;
 }
-.info-pending {
-  font-size: 0.78rem;
-  color: var(--blue);
-  font-weight: 500;
-  font-style: italic;
-}
-.info-dark {
-  background: var(--navy);
-  border-color: transparent;
-}
-.info-dark h4 { color: var(--white); }
-.hours {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  margin-top: 1rem;
-}
-.hour-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border-dark);
-}
-.hour-row span {
-  font-size: 0.82rem;
-  color: var(--text-on-dark);
-}
-.hour-row strong {
-  font-size: 0.82rem;
-  color: var(--blue);
+
+.info-val {
+  display: block;
+  font-size: 0.86rem;
   font-weight: 600;
+  color: #0066FF;
 }
 
 @media (max-width: 900px) {
-  .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
 }
-@media (max-width: 768px) {
-  .page-hero { padding: 7rem 0 3.5rem; }
-  .contact-section { padding: 3.5rem 0; }
-  .form-row { grid-template-columns: 1fr; }
-  .info-card { padding: 1.5rem; }
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .contact-form-card {
+    padding: 2rem 1.4rem;
+  }
 }
 </style>

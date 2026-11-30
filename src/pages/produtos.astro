@@ -1,0 +1,237 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import FloatingCTA from '../components/FloatingCTA.astro';
+---
+
+<Layout
+  title="Produtos | SEGAT Radiocomunicação"
+  description="Conheça nossa linha de produtos: rádios comunicadores portáteis, transceptores veiculares, repetidoras digitais e acessórios originais homologados Anatel."
+  activePath="/produtos"
+>
+  <Nav slot="nav" activePath="/produtos" />
+
+  <!-- Page Header -->
+  <section class="prod-hero">
+    <div class="prod-hero-glow" aria-hidden="true"></div>
+    <div class="container prod-hero-content">
+      <span class="eyebrow-label">CATÁLOGO DE PRODUTOS</span>
+      <h1 class="section-headline">
+        Equipamentos de alta performance <span class="highlight">homologados</span>.
+      </h1>
+      <p class="section-lead">
+        Rádios portáteis, móveis veiculares e estações base selecionados com rigor técnico para entregar máximo alcance, durabilidade extrema e áudio cristalino.
+      </p>
+    </div>
+  </section>
+
+  <!-- Products Category Grid -->
+  <section class="prod-section">
+    <div class="container">
+      <div class="prod-grid">
+        <!-- Item 1 -->
+        <div class="prod-card reveal">
+          <div class="prod-visual">
+            <img src="/images/mockup-radio.jpg" alt="Rádios Portáteis HT" loading="lazy" />
+            <span class="prod-tag">PORTÁTEIS</span>
+          </div>
+          <div class="prod-info">
+            <h3>Rádios Portáteis (HT)</h3>
+            <p>Modelos analógicos e digitais DMR com certificação IP67. Bateria de longa duração para turnos ininterruptos de trabalho.</p>
+            <ul class="prod-specs">
+              <li>Potência ajustável até 5W</li>
+              <li>Até 128 canais programáveis</li>
+              <li>Cancelamento ativo de ruído</li>
+              <li>Alerta de homem caído e botão SOS</li>
+            </ul>
+            <a href="/contato" class="btn-primary" style="width: 100%; margin-top: 1.5rem;">SOLICITAR COTAÇÃO</a>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="prod-card reveal reveal-delay-1">
+          <div class="prod-visual">
+            <img src="/images/hero-products.png" alt="Rádios Móveis e Estações Base" loading="lazy" style="object-position: left center;" />
+            <span class="prod-tag">VEICULARES & BASE</span>
+          </div>
+          <div class="prod-info">
+            <h3>Rádios Móveis & Veiculares</h3>
+            <p>Transceptores de alta potência para instalação em viaturas, frotas de caminhões, tratores e centrais operacionais de comando.</p>
+            <ul class="prod-specs">
+              <li>Potência de 25W a 50W</li>
+              <li>Display alfanumérico iluminado</li>
+              <li>Compatível com microfone DTMF</li>
+              <li>Integração GPS para telemetria de frota</li>
+            </ul>
+            <a href="/contato" class="btn-primary" style="width: 100%; margin-top: 1.5rem;">SOLICITAR COTAÇÃO</a>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="prod-card reveal reveal-delay-2">
+          <div class="prod-visual">
+            <img src="/images/mockup-fachada.jpg" alt="Repetidoras Digitais" loading="lazy" />
+            <span class="prod-tag">REPETIDORAS</span>
+          </div>
+          <div class="prod-info">
+            <h3>Repetidoras Digitais DMR</h3>
+            <p>Infraestrutura de ponta para cobertura em múltiplos pavimentos, subsolos, galpões e regiões acidentadas de grande extensão.</p>
+            <ul class="prod-specs">
+              <li>Ciclo de operação 100% contínuo</li>
+              <li>Dois slots de voz simultâneos</li>
+              <li>Conexão de sites via link IP</li>
+              <li>Gabinete padrão rack 19"</li>
+            </ul>
+            <a href="/contato" class="btn-primary" style="width: 100%; margin-top: 1.5rem;">SOLICITAR COTAÇÃO</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CtaBanner />
+  <Footer slot="footer" />
+  <FloatingCTA />
+</Layout>
+
+<style>
+.prod-hero {
+  padding: 8.5rem 0 4.5rem;
+  background: radial-gradient(circle at 60% 30%, #001A4D 0%, #00081F 60%);
+  position: relative;
+  overflow: hidden;
+}
+
+.prod-hero-glow {
+  position: absolute;
+  top: 10%;
+  right: 15%;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(0, 102, 255, 0.18) 0%, transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.prod-hero-content {
+  position: relative;
+  z-index: 10;
+  max-width: 820px;
+}
+
+.prod-section {
+  padding: 5rem 0 6rem;
+  background: #000B24;
+}
+
+.prod-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.prod-card {
+  background: #07132B;
+  border: 1px solid rgba(0, 102, 255, 0.2);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.prod-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 102, 255, 0.5);
+  box-shadow: 0 15px 40px rgba(0, 102, 255, 0.2);
+}
+
+.prod-visual {
+  position: relative;
+  aspect-ratio: 16/10;
+  background: #00081F;
+  overflow: hidden;
+}
+
+.prod-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.prod-card:hover .prod-visual img {
+  transform: scale(1.05);
+}
+
+.prod-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(0, 8, 31, 0.85);
+  border: 1px solid rgba(0, 102, 255, 0.3);
+  color: #0066FF;
+  font-family: 'Sora', sans-serif;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.prod-info {
+  padding: 1.8rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.prod-info h3 {
+  font-size: 1.15rem;
+  color: #FFFFFF;
+  margin-bottom: 0.65rem;
+}
+
+.prod-info p {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+.prod-specs {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 1rem;
+}
+
+.prod-specs li {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.75);
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.prod-specs li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #0066FF;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .prod-grid {
+    grid-template-columns: 1fr;
+    max-width: 580px;
+    margin: 0 auto;
+  }
+}
+</style>

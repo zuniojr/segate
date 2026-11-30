@@ -1,214 +1,246 @@
 ---
+import Logo from './Logo.astro';
 ---
 
-<footer class="footer">
-  <div class="container footer-inner">
-    <div class="footer-brand">
-      <a href="/" class="footer-logo" aria-label="SEGAT Radiocomunicação">
-        <div class="logo-mark-footer">
-          <svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="24" cy="24" r="23" stroke="#0066FF" stroke-width="2" fill="none"/>
-            <path d="M24 8C16.268 8 10 14.268 10 22c0 5.5 3.17 10.26 7.78 12.56l1.5-3.2A10.96 10.96 0 0113 22c0-6.075 4.925-11 11-11 2.5 0 4.8.83 6.65 2.23l2.1-2.74A13.93 13.93 0 0024 8z" fill="#0066FF"/>
-            <circle cx="24" cy="22" r="4" fill="#0066FF"/>
-            <line x1="24" y1="26" x2="24" y2="38" stroke="#0066FF" stroke-width="2.5" stroke-linecap="round"/>
-          </svg>
-        </div>
-        <div class="footer-logo-text">
-          <span class="footer-logo-name">SEGAT</span>
-          <span class="footer-logo-sub">RADIOCOMUNICAÇÃO</span>
-        </div>
-      </a>
-      <p>Soluções profissionais em radiocomunicação. Conectando, protegendo e aproximando operações que exigem confiabilidade e eficiência.</p>
-      <div class="footer-tagline">
-        Conectando · Protegendo · Aproximando
+<footer class="segat-footer">
+  <div class="container footer-main">
+    <!-- Brand column -->
+    <div class="footer-col-brand">
+      <Logo variant="full" height={36} />
+      <p class="brand-bio">
+        Soluções completas em radiocomunicação profissional para indústrias, segurança, logística, eventos e operações que exigem conectividade ininterrupta.
+      </p>
+      <div class="brand-slogan-pill">
+        CONECTANDO · PROTEGENDO · APROXIMANDO
       </div>
     </div>
 
-    <nav class="footer-nav" aria-label="Navegação">
-      <h4>Navegação</h4>
-      <a href="/">Início</a>
-      <a href="/sobre">Sobre Nós</a>
-      <a href="/solucoes">Soluções</a>
-      <a href="/contato">Contato</a>
-    </nav>
+    <!-- Navigation Column -->
+    <div class="footer-nav-col">
+      <h4 class="footer-col-title">Navegação</h4>
+      <ul class="footer-links">
+        <li><a href="/">Início</a></li>
+        <li><a href="/sobre">A SEGAT</a></li>
+        <li><a href="/solucoes">Soluções</a></li>
+        <li><a href="/produtos">Produtos</a></li>
+        <li><a href="/servicos">Serviços</a></li>
+        <li><a href="/contato">Contato</a></li>
+      </ul>
+    </div>
 
-    <nav class="footer-nav" aria-label="Soluções">
-      <h4>Soluções</h4>
-      <a href="/solucoes">Rádios Comunicadores</a>
-      <a href="/solucoes">Sistemas de Repetidoras</a>
-      <a href="/solucoes">Manutenção e Suporte</a>
-      <a href="/solucoes">Consultoria Técnica</a>
-      <a href="/solucoes">Locação de Equipamentos</a>
-    </nav>
+    <!-- Solutions Column -->
+    <div class="footer-nav-col">
+      <h4 class="footer-col-title">Soluções</h4>
+      <ul class="footer-links">
+        <li><a href="/solucoes">Rádios Portáteis (HT)</a></li>
+        <li><a href="/solucoes">Rádios Veiculares / Base</a></li>
+        <li><a href="/solucoes">Sistemas de Repetidoras DMR</a></li>
+        <li><a href="/solucoes">Locação para Eventos</a></li>
+        <li><a href="/solucoes">Manutenção & Assistência</a></li>
+        <li><a href="/solucoes">Licenciamento Anatel</a></li>
+      </ul>
+    </div>
 
-    <nav class="footer-nav" aria-label="Contato">
-      <h4>Contato</h4>
-      <a href="/contato">Fale Conosco</a>
-      <a href="/contato">Solicitar Orçamento</a>
-      <a href="/contato">Suporte Técnico</a>
-    </nav>
+    <!-- Contact & Direct Support -->
+    <div class="footer-nav-col">
+      <h4 class="footer-col-title">Atendimento</h4>
+      <div class="footer-contact-items">
+        <div class="contact-line">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0066FF" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <div>
+            <span class="label">Central de Atendimento</span>
+            <span class="val">Canal direto via WhatsApp</span>
+          </div>
+        </div>
+
+        <div class="contact-line">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0066FF" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <div>
+            <span class="label">E-mail Comercial</span>
+            <span class="val">contato@segatradiocomunicacao.com.br</span>
+          </div>
+        </div>
+
+        <div class="contact-line">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0066FF" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <div>
+            <span class="label">Horário de Operação</span>
+            <span class="val">Segunda a Sexta: 08h às 18h</span>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 
-  <div class="footer-bottom">
-    <div class="container footer-bottom-inner">
+  <div class="footer-sub-bar">
+    <div class="container sub-bar-inner">
       <p>© 2026 SEGAT Radiocomunicação. Todos os direitos reservados.</p>
-      <div class="footer-social">
-        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
-        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+      <div class="sub-bar-badges">
+        <span>Homologado Anatel</span>
+        <span class="dot">•</span>
+        <span>Tecnologia Digital & Analógica</span>
       </div>
     </div>
   </div>
 </footer>
 
 <style>
-.footer {
-  background: var(--navy-dark);
-  border-top: 1px solid var(--border-dark);
-  padding: 5rem 0 0;
-}
-.footer-inner {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 3rem;
-  padding-bottom: 4rem;
+.segat-footer {
+  background: #00040F;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 5rem;
 }
 
-/* Brand */
-.footer-brand {
-  flex: 1 1 320px;
-  max-width: 380px;
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr 1fr 1.2fr;
+  gap: 3.5rem;
+  padding-bottom: 4.5rem;
 }
-.footer-logo {
+
+.footer-col-brand {
   display: flex;
-  align-items: center;
-  gap: 0.65rem;
-  text-decoration: none;
-  margin-bottom: 1.25rem;
+  flex-direction: column;
 }
-.footer-logo-name {
-  font-family: var(--font);
-  font-size: 1.1rem;
+
+.brand-bio {
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.65;
+  margin: 1.4rem 0 1.5rem;
+  max-width: 320px;
+}
+
+.brand-slogan-pill {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.64rem;
   font-weight: 700;
-  letter-spacing: 3px;
-  color: var(--white);
-  line-height: 1;
-}
-.footer-logo-sub {
-  font-family: var(--font);
-  font-size: 0.42rem;
-  font-weight: 500;
-  letter-spacing: 3px;
-  color: var(--blue);
-  line-height: 1;
-  display: block;
-  margin-top: 2px;
-}
-.footer-brand p {
-  font-size: 0.85rem;
-  color: var(--text-on-dark);
-  line-height: 1.7;
-}
-.footer-tagline {
-  margin-top: 1rem;
-  font-size: 0.7rem;
-  font-weight: 600;
   letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--blue);
-  opacity: 0.6;
+  color: #0066FF;
+  background: rgba(0, 102, 255, 0.08);
+  border: 1px solid rgba(0, 102, 255, 0.25);
+  padding: 0.4rem 0.85rem;
+  border-radius: 100px;
+  align-self: flex-start;
 }
 
-/* Nav */
-.footer-nav {
+.footer-col-title {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  letter-spacing: 0.5px;
+  margin-bottom: 1.4rem;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
-  flex: 0 1 auto;
 }
-.footer-nav h4 {
-  font-family: var(--font);
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--white);
-  margin-bottom: 0.5rem;
-}
-.footer-nav a {
-  font-size: 0.82rem;
-  color: var(--text-on-dark);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-.footer-nav a:hover { color: var(--blue); }
 
-/* Bottom */
-.footer-bottom {
-  border-top: 1px solid var(--border-dark);
+.footer-links a {
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.68);
+  text-decoration: none;
+  transition: all 0.2s ease;
 }
-.footer-bottom-inner {
+
+.footer-links a:hover {
+  color: #0066FF;
+  padding-left: 4px;
+}
+
+.footer-contact-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.contact-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.contact-line svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.contact-line .label {
+  display: block;
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.48);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.contact-line .val {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #FFFFFF;
+}
+
+.footer-sub-bar {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 1.5rem 0;
+  background: #00030A;
+}
+
+.sub-bar-inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1.5rem 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
-.footer-bottom p {
-  font-size: 0.75rem;
-  color: var(--text-muted);
-}
-.footer-social {
-  display: flex;
-  gap: 1.5rem;
-}
-.footer-social a {
-  font-size: 0.82rem;
-  color: var(--text-muted);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-.footer-social a:hover { color: var(--blue); }
 
-@media (max-width: 768px) {
-  .footer { padding: 3.5rem 0 0; }
-  .footer-inner {
-    display: grid;
+.sub-bar-inner p {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.48);
+  margin: 0;
+}
+
+.sub-bar-badges {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.sub-bar-badges .dot {
+  color: #0066FF;
+}
+
+@media (max-width: 1024px) {
+  .footer-main {
     grid-template-columns: 1fr 1fr;
-    gap: 2rem 1.25rem;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 2.2rem;
     padding-bottom: 3rem;
   }
-  .footer-brand {
-    grid-column: 1 / -1;
-    max-width: 100%;
-    border-bottom: 1px solid var(--border-dark);
-    padding-bottom: 2rem;
-  }
-  .footer-nav { gap: 0.5rem; }
-  .footer-nav h4 {
-    font-size: 0.82rem;
-    color: var(--blue);
-    margin-bottom: 0.5rem;
-    padding-bottom: 0.35rem;
-    border-bottom: 1px solid var(--border-dark);
-  }
-  .footer-nav a {
-    padding: 0.3rem 0;
-    min-height: 40px;
-    display: flex;
-    align-items: center;
-    font-size: 0.8rem;
-  }
-  .footer-bottom-inner {
+  .sub-bar-inner {
     flex-direction: column;
     text-align: center;
-    gap: 1.25rem;
-    padding: 1.5rem 1.25rem 2rem;
-  }
-  .footer-social { gap: 1rem; }
-  .footer-social a {
-    padding: 0.4rem 0.75rem;
-    background: rgba(255,255,255,0.05);
-    border-radius: var(--radius-full);
-    border: 1px solid var(--border-dark);
-    font-size: 0.78rem;
   }
 }
 </style>

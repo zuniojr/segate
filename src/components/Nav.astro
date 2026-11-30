@@ -1,251 +1,307 @@
 ---
+import Logo from './Logo.astro';
+
+interface Props {
+  activePath?: string;
+}
+
+const { activePath = '/' } = Astro.props;
 ---
 
-<nav class="nav" id="main-nav">
-  <div class="nav-inner">
-    <a href="/" class="nav-logo" aria-label="SEGAT Radiocomunicação">
-      <div class="logo-mark">
-        <svg width="36" height="36" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="24" cy="24" r="23" stroke="#0066FF" stroke-width="2" fill="none"/>
-          <path d="M24 8C16.268 8 10 14.268 10 22c0 5.5 3.17 10.26 7.78 12.56l1.5-3.2A10.96 10.96 0 0113 22c0-6.075 4.925-11 11-11 2.5 0 4.8.83 6.65 2.23l2.1-2.74A13.93 13.93 0 0024 8z" fill="#0066FF"/>
-          <path d="M33.5 14.5l-2.1 2.74A10.96 10.96 0 0135 22c0 6.075-4.925 11-11 11-1.8 0-3.5-.43-5-1.2l-1.5 3.2c1.95.9 4.12 1.4 6.5 1.4 7.732 0 14-6.268 14-14 0-3.3-1.14-6.33-3.05-8.73z" fill="#0066FF" opacity="0.6"/>
-          <circle cx="24" cy="22" r="4" fill="#0066FF"/>
-          <line x1="24" y1="26" x2="24" y2="38" stroke="#0066FF" stroke-width="2.5" stroke-linecap="round"/>
-        </svg>
-      </div>
-      <div class="logo-text">
-        <span class="logo-name">SEGAT</span>
-        <span class="logo-sub">RADIOCOMUNICAÇÃO</span>
-      </div>
+<header class="segat-header" id="main-nav">
+  <div class="segat-nav-inner">
+    <!-- Brand Logo -->
+    <a href="/" class="segat-nav-brand" aria-label="SEGAT Radiocomunicação">
+      <Logo variant="full" height={34} />
     </a>
 
-    <ul class="nav-links">
-      <li><a href="/">Início</a></li>
-      <li><a href="/sobre">Sobre</a></li>
-      <li><a href="/solucoes">Soluções</a></li>
-      <li><a href="/contato">Contato</a></li>
-    </ul>
+    <!-- Desktop Navigation Links -->
+    <nav class="segat-nav-menu" aria-label="Navegação principal">
+      <a href="/" class={`nav-item ${activePath === '/' ? 'active' : ''}`}>
+        INÍCIO
+      </a>
+      <a href="/sobre" class={`nav-item ${activePath === '/sobre' ? 'active' : ''}`}>
+        A SEGAT
+      </a>
+      <a href="/solucoes" class={`nav-item ${activePath === '/solucoes' ? 'active' : ''}`}>
+        SOLUÇÕES
+      </a>
+      <a href="/produtos" class={`nav-item ${activePath === '/produtos' ? 'active' : ''}`}>
+        PRODUTOS
+      </a>
+      <a href="/servicos" class={`nav-item ${activePath === '/servicos' ? 'active' : ''}`}>
+        SERVIÇOS
+      </a>
+      <a href="/contato" class={`nav-item ${activePath === '/contato' ? 'active' : ''}`}>
+        CONTATO
+      </a>
+    </nav>
 
-    <a href="/contato" class="nav-cta btn btn-primary">
-      Fale Conosco
-    </a>
-
-    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    <!-- Header CTA -->
+    <div class="segat-nav-actions">
+      <a href="/contato" class="btn-nav-cta">
+        FALE CONOSCO
+      </a>
+      
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
   </div>
 
-  <div class="mobile-menu" id="mobile-menu">
-    <a href="/">Início</a>
-    <a href="/sobre">Sobre</a>
-    <a href="/solucoes">Soluções</a>
-    <a href="/contato">Contato</a>
-    <a href="/contato" class="mobile-cta">Fale Conosco</a>
+  <!-- Mobile Drawer -->
+  <div class="segat-mobile-drawer" id="mobile-drawer">
+    <div class="mobile-drawer-inner">
+      <a href="/" class={`mobile-link ${activePath === '/' ? 'active' : ''}`}>INÍCIO</a>
+      <a href="/sobre" class={`mobile-link ${activePath === '/sobre' ? 'active' : ''}`}>A SEGAT</a>
+      <a href="/solucoes" class={`mobile-link ${activePath === '/solucoes' ? 'active' : ''}`}>SOLUÇÕES</a>
+      <a href="/produtos" class={`mobile-link ${activePath === '/produtos' ? 'active' : ''}`}>PRODUTOS</a>
+      <a href="/servicos" class={`mobile-link ${activePath === '/servicos' ? 'active' : ''}`}>SERVIÇOS</a>
+      <a href="/contato" class={`mobile-link ${activePath === '/contato' ? 'active' : ''}`}>CONTATO</a>
+      <a href="/contato" class="mobile-btn-cta">FALE CONOSCO</a>
+    </div>
   </div>
-</nav>
+</header>
 
 <style>
-.nav {
+.segat-header {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 1000;
-  transition: background 0.4s var(--ease), box-shadow 0.4s var(--ease);
-}
-.nav.scrolled {
-  background: rgba(11, 29, 58, 0.95);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  box-shadow: 0 1px 0 var(--border-dark);
-}
-.nav-inner {
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 1.2rem 1.5rem;
+  background: rgba(6, 13, 26, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Logo */
-.nav-logo {
+.segat-header.scrolled {
+  background: rgba(5, 11, 22, 0.96);
+  border-bottom-color: rgba(0, 102, 255, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+}
+
+.segat-nav-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0.9rem 1.5rem;
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.segat-nav-brand {
+  display: flex;
+  align-items: center;
   text-decoration: none;
   flex-shrink: 0;
 }
-.logo-mark svg {
-  display: block;
-}
-.logo-text {
+
+/* Nav Menu */
+.segat-nav-menu {
   display: flex;
-  flex-direction: column;
-}
-.logo-name {
-  font-family: var(--font);
-  font-size: 1.3rem;
-  font-weight: 700;
-  letter-spacing: 4px;
-  color: var(--white);
-  line-height: 1;
-}
-.logo-sub {
-  font-family: var(--font);
-  font-size: 0.5rem;
-  font-weight: 500;
-  letter-spacing: 3.5px;
-  color: var(--blue);
-  line-height: 1;
-  margin-top: 3px;
+  align-items: center;
+  gap: 2.2rem;
 }
 
-/* Links */
-.nav-links {
-  display: flex;
-  list-style: none;
-  gap: 2rem;
-  margin: 0 0 0 auto;
-  padding: 0;
-}
-.nav-links a {
-  font-family: var(--font);
-  font-size: var(--text-xs);
+.nav-item {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: var(--text-on-dark);
+  color: rgba(255, 255, 255, 0.75);
   text-decoration: none;
-  transition: color 0.25s;
   position: relative;
+  padding: 0.5rem 0;
+  transition: color 0.25s ease;
 }
-.nav-links a::after {
+
+.nav-item:hover {
+  color: #FFFFFF;
+}
+
+.nav-item::after {
   content: '';
   position: absolute;
-  bottom: -4px;
+  bottom: 0;
   left: 0;
   width: 0;
   height: 2px;
-  background: var(--blue);
-  transition: width 0.3s var(--ease);
-}
-.nav-links a:hover { color: var(--white); }
-.nav-links a:hover::after { width: 100%; }
-
-/* CTA */
-.nav-cta {
-  flex-shrink: 0;
-  padding: 0.6rem 1.4rem;
-  font-size: var(--text-xs);
-  letter-spacing: 1px;
+  background: #0066FF;
+  box-shadow: 0 0 8px rgba(0, 102, 255, 0.8);
+  transition: width 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-/* Hamburger */
-.hamburger {
+.nav-item.active {
+  color: #FFFFFF;
+}
+
+.nav-item.active::after {
+  width: 100%;
+}
+
+.nav-item:hover::after {
+  width: 100%;
+}
+
+/* Nav Actions */
+.segat-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-nav-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #0066FF;
+  color: #FFFFFF;
+  font-family: 'Sora', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  padding: 0.65rem 1.4rem;
+  border-radius: 6px;
+  text-decoration: none;
+  line-height: 1;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 15px rgba(0, 102, 255, 0.35);
+}
+
+.btn-nav-cta:hover {
+  background: #1A75FF;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 22px rgba(0, 102, 255, 0.55);
+}
+
+/* Mobile Toggle */
+.nav-toggle {
   display: none;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: 5px;
-  background: none;
-  border: none;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  padding: 8px 10px;
   cursor: pointer;
-  padding: 8px;
-  min-width: 44px;
-  min-height: 44px;
-  margin-left: auto;
-}
-.hamburger span {
-  display: block;
-  width: 22px;
-  height: 2px;
-  background: var(--white);
-  transition: all 0.3s var(--ease);
-  border-radius: 2px;
-}
-.hamburger.active span:nth-child(1) {
-  transform: rotate(45deg) translate(5px, 5px);
-}
-.hamburger.active span:nth-child(2) {
-  opacity: 0;
-}
-.hamburger.active span:nth-child(3) {
-  transform: rotate(-45deg) translate(5px, -5px);
+  width: 42px;
+  height: 40px;
 }
 
-/* Mobile menu */
-.mobile-menu {
-  display: none;
-  flex-direction: column;
-  background: rgba(11, 29, 58, 0.98);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-top: 1px solid var(--border-dark);
-  padding: 0.5rem 0;
+.nav-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: #FFFFFF;
+  border-radius: 2px;
+  transition: all 0.3s ease;
 }
-.mobile-menu.open { display: flex; }
-.mobile-menu a {
-  font-family: var(--font);
-  font-size: 0.82rem;
+
+.nav-toggle.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.nav-toggle.open span:nth-child(2) {
+  opacity: 0;
+}
+.nav-toggle.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Mobile Drawer */
+.segat-mobile-drawer {
+  display: none;
+  background: rgba(6, 13, 26, 0.98);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.25rem 1.5rem;
+  backdrop-filter: blur(20px);
+}
+
+.segat-mobile-drawer.open {
+  display: block;
+}
+
+.mobile-drawer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.mobile-link {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: var(--text-on-dark);
-  padding: 1rem 1.5rem;
-  min-height: 48px;
-  display: flex;
-  align-items: center;
-  border-bottom: 1px solid var(--border-dark);
+  color: rgba(255, 255, 255, 0.8);
   text-decoration: none;
-  transition: color 0.2s, background 0.2s;
-}
-.mobile-menu a:hover,
-.mobile-menu a:active {
-  color: var(--blue);
-  background: rgba(0, 102, 255, 0.05);
-}
-.mobile-cta {
-  margin: 1rem 1.25rem 0.75rem !important;
-  background: var(--blue) !important;
-  color: var(--white) !important;
-  border-radius: var(--radius) !important;
-  justify-content: center !important;
-  min-height: 52px !important;
-  border-bottom: none !important;
-  box-shadow: 0 4px 15px rgba(0, 102, 255, 0.3);
+  padding: 0.85rem 1rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
 }
 
-@media (max-width: 900px) {
-  .nav-links { display: none; }
-  .nav-cta { display: none; }
-  .hamburger { display: flex; }
-  .nav-inner { gap: 1rem; padding: 0.75rem 1.25rem; }
-  .logo-mark svg { width: 28px; height: 28px; }
-  .logo-name { font-size: 1rem; letter-spacing: 3px; }
-  .logo-sub { font-size: 0.42rem; letter-spacing: 2.5px; }
+.mobile-link.active,
+.mobile-link:hover {
+  color: #0066FF;
+  background: rgba(0, 102, 255, 0.08);
+}
+
+.mobile-btn-cta {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0066FF;
+  color: #FFFFFF;
+  font-family: 'Sora', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.95rem;
+  border-radius: 6px;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(0, 102, 255, 0.35);
+}
+
+@media (max-width: 960px) {
+  .segat-nav-menu {
+    display: none;
+  }
+  .btn-nav-cta {
+    display: none;
+  }
+  .nav-toggle {
+    display: flex;
+  }
 }
 </style>
 
 <script>
-  // Nav scroll
   const nav = document.getElementById('main-nav');
+  const toggle = document.getElementById('nav-toggle');
+  const drawer = document.getElementById('mobile-drawer');
+
   window.addEventListener('scroll', () => {
-    nav?.classList.toggle('scrolled', window.scrollY > 50);
+    if (window.scrollY > 40) {
+      nav?.classList.add('scrolled');
+    } else {
+      nav?.classList.remove('scrolled');
+    }
   }, { passive: true });
 
-  // Hamburger
-  const hamburger = document.getElementById('hamburger');
-  const mobileMenu = document.getElementById('mobile-menu');
-  hamburger?.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    hamburger.setAttribute('aria-expanded', hamburger.classList.contains('active').toString());
-    mobileMenu?.classList.toggle('open');
-  });
-  mobileMenu?.querySelectorAll('a').forEach(a => {
-    a.addEventListener('click', () => {
-      mobileMenu.classList.remove('open');
-      hamburger?.classList.remove('active');
-    });
+  toggle?.addEventListener('click', () => {
+    const isOpen = toggle.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', isOpen.toString());
+    drawer?.classList.toggle('open');
   });
 </script>

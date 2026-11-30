@@ -1,46 +1,86 @@
 ---
 ---
 
-<a href="/contato" class="floating-cta" aria-label="Fale Conosco">
-  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-  </svg>
+<a 
+  href="https://wa.me/?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20soluções%20em%20radiocomunicação%20da%20SEGAT." 
+  class="segat-floating-cta" 
+  target="_blank" 
+  rel="noopener noreferrer" 
+  aria-label="Falar com especialista no WhatsApp"
+>
+  <span class="cta-tooltip">Fale com um especialista</span>
+  <div class="cta-icon-bubble">
+    <!-- WhatsApp SVG icon -->
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z" fill="#25D366"/>
+      <path d="M17.52 14.33C17.22 14.18 15.75 13.45 15.48 13.35C15.21 13.25 15.01 13.2 14.81 13.5C14.61 13.8 14.04 14.47 13.86 14.67C13.69 14.87 13.51 14.9 13.21 14.75C12.91 14.6 11.95 14.28 10.82 13.27C9.94 12.48 9.34 11.51 9.17 11.21C9 10.91 9.15 10.75 9.3 10.6C9.43 10.47 9.59 10.25 9.74 10.08C9.89 9.9 9.94 9.78 10.04 9.58C10.14 9.38 10.09 9.2 10.01 9.05C9.94 8.9 9.34 7.42 9.09 6.82C8.85 6.23 8.6 6.32 8.43 6.31L7.86 6.3C7.66 6.3 7.34 6.37 7.06 6.67C6.79 6.97 6.01 7.7 6.01 9.17C6.01 10.65 7.09 12.07 7.24 12.27C7.39 12.47 9.36 15.51 12.38 16.81C13.1 17.12 13.66 17.31 14.1 17.45C14.82 17.68 15.48 17.65 16 17.57C16.58 17.48 17.78 16.84 18.03 16.14C18.28 15.44 18.28 14.84 18.21 14.72C18.13 14.59 17.82 14.48 17.52 14.33Z" fill="white"/>
+    </svg>
+  </div>
 </a>
 
 <style>
-.floating-cta {
+.segat-floating-cta {
   position: fixed;
-  bottom: 24px;
-  right: 20px;
-  background: var(--blue);
-  color: var(--white);
-  border-radius: 50%;
+  bottom: 26px;
+  right: 24px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.cta-tooltip {
+  background: rgba(0, 8, 31, 0.92);
+  color: #FFFFFF;
+  font-family: 'Sora', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.45rem 0.85rem;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 102, 255, 0.3);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(10px);
+  transition: all 0.3s ease;
+}
+
+.segat-floating-cta:hover .cta-tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.cta-icon-bubble {
   width: 56px;
   height: 56px;
+  border-radius: 50%;
+  background: #25D366;
   display: flex;
-  justify-content: center;
   align-items: center;
-  box-shadow: 0 6px 20px rgba(0, 102, 255, 0.4);
-  z-index: 999;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  touch-action: manipulation;
+  justify-content: center;
+  box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4);
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s ease;
 }
-.floating-cta:hover {
+
+.segat-floating-cta:hover .cta-icon-bubble {
   transform: scale(1.08);
-  box-shadow: 0 8px 25px rgba(0, 102, 255, 0.5);
+  box-shadow: 0 8px 30px rgba(37, 211, 102, 0.6);
 }
-.floating-cta:active {
-  transform: scale(0.95);
-}
-.floating-cta svg {
-  stroke: var(--white);
-}
+
 @media (max-width: 768px) {
-  .floating-cta {
+  .cta-tooltip {
+    display: none;
+  }
+  .segat-floating-cta {
     bottom: 20px;
-    right: 16px;
-    width: 54px;
-    height: 54px;
+    right: 18px;
+  }
+  .cta-icon-bubble {
+    width: 52px;
+    height: 52px;
   }
 }
 </style>
