@@ -1,0 +1,214 @@
+---
+---
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="footer-logo" aria-label="SEGAT Radiocomunicação">
+        <div class="logo-mark-footer">
+          <svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="23" stroke="#0066FF" stroke-width="2" fill="none"/>
+            <path d="M24 8C16.268 8 10 14.268 10 22c0 5.5 3.17 10.26 7.78 12.56l1.5-3.2A10.96 10.96 0 0113 22c0-6.075 4.925-11 11-11 2.5 0 4.8.83 6.65 2.23l2.1-2.74A13.93 13.93 0 0024 8z" fill="#0066FF"/>
+            <circle cx="24" cy="22" r="4" fill="#0066FF"/>
+            <line x1="24" y1="26" x2="24" y2="38" stroke="#0066FF" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="footer-logo-text">
+          <span class="footer-logo-name">SEGAT</span>
+          <span class="footer-logo-sub">RADIOCOMUNICAÇÃO</span>
+        </div>
+      </a>
+      <p>Soluções profissionais em radiocomunicação. Conectando, protegendo e aproximando operações que exigem confiabilidade e eficiência.</p>
+      <div class="footer-tagline">
+        Conectando · Protegendo · Aproximando
+      </div>
+    </div>
+
+    <nav class="footer-nav" aria-label="Navegação">
+      <h4>Navegação</h4>
+      <a href="/">Início</a>
+      <a href="/sobre">Sobre Nós</a>
+      <a href="/solucoes">Soluções</a>
+      <a href="/contato">Contato</a>
+    </nav>
+
+    <nav class="footer-nav" aria-label="Soluções">
+      <h4>Soluções</h4>
+      <a href="/solucoes">Rádios Comunicadores</a>
+      <a href="/solucoes">Sistemas de Repetidoras</a>
+      <a href="/solucoes">Manutenção e Suporte</a>
+      <a href="/solucoes">Consultoria Técnica</a>
+      <a href="/solucoes">Locação de Equipamentos</a>
+    </nav>
+
+    <nav class="footer-nav" aria-label="Contato">
+      <h4>Contato</h4>
+      <a href="/contato">Fale Conosco</a>
+      <a href="/contato">Solicitar Orçamento</a>
+      <a href="/contato">Suporte Técnico</a>
+    </nav>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© 2026 SEGAT Radiocomunicação. Todos os direitos reservados.</p>
+      <div class="footer-social">
+        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+.footer {
+  background: var(--navy-dark);
+  border-top: 1px solid var(--border-dark);
+  padding: 5rem 0 0;
+}
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3rem;
+  padding-bottom: 4rem;
+}
+
+/* Brand */
+.footer-brand {
+  flex: 1 1 320px;
+  max-width: 380px;
+}
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  margin-bottom: 1.25rem;
+}
+.footer-logo-name {
+  font-family: var(--font);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--white);
+  line-height: 1;
+}
+.footer-logo-sub {
+  font-family: var(--font);
+  font-size: 0.42rem;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: var(--blue);
+  line-height: 1;
+  display: block;
+  margin-top: 2px;
+}
+.footer-brand p {
+  font-size: 0.85rem;
+  color: var(--text-on-dark);
+  line-height: 1.7;
+}
+.footer-tagline {
+  margin-top: 1rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--blue);
+  opacity: 0.6;
+}
+
+/* Nav */
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 0 1 auto;
+}
+.footer-nav h4 {
+  font-family: var(--font);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.footer-nav a {
+  font-size: 0.82rem;
+  color: var(--text-on-dark);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-nav a:hover { color: var(--blue); }
+
+/* Bottom */
+.footer-bottom {
+  border-top: 1px solid var(--border-dark);
+}
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 1.5rem;
+}
+.footer-bottom p {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+.footer-social {
+  display: flex;
+  gap: 1.5rem;
+}
+.footer-social a {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-social a:hover { color: var(--blue); }
+
+@media (max-width: 768px) {
+  .footer { padding: 3.5rem 0 0; }
+  .footer-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem 1.25rem;
+    padding-bottom: 3rem;
+  }
+  .footer-brand {
+    grid-column: 1 / -1;
+    max-width: 100%;
+    border-bottom: 1px solid var(--border-dark);
+    padding-bottom: 2rem;
+  }
+  .footer-nav { gap: 0.5rem; }
+  .footer-nav h4 {
+    font-size: 0.82rem;
+    color: var(--blue);
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--border-dark);
+  }
+  .footer-nav a {
+    padding: 0.3rem 0;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    font-size: 0.8rem;
+  }
+  .footer-bottom-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.25rem;
+    padding: 1.5rem 1.25rem 2rem;
+  }
+  .footer-social { gap: 1rem; }
+  .footer-social a {
+    padding: 0.4rem 0.75rem;
+    background: rgba(255,255,255,0.05);
+    border-radius: var(--radius-full);
+    border: 1px solid var(--border-dark);
+    font-size: 0.78rem;
+  }
+}
+</style>

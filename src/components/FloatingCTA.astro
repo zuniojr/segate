@@ -1,0 +1,46 @@
+---
+---
+
+<a href="/contato" class="floating-cta" aria-label="Fale Conosco">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+  </svg>
+</a>
+
+<style>
+.floating-cta {
+  position: fixed;
+  bottom: 24px;
+  right: 20px;
+  background: var(--blue);
+  color: var(--white);
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 6px 20px rgba(0, 102, 255, 0.4);
+  z-index: 999;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  touch-action: manipulation;
+}
+.floating-cta:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 25px rgba(0, 102, 255, 0.5);
+}
+.floating-cta:active {
+  transform: scale(0.95);
+}
+.floating-cta svg {
+  stroke: var(--white);
+}
+@media (max-width: 768px) {
+  .floating-cta {
+    bottom: 20px;
+    right: 16px;
+    width: 54px;
+    height: 54px;
+  }
+}
+</style>

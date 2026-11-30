@@ -1,0 +1,315 @@
+---
+---
+
+<section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-gradient"></div>
+    <div class="hero-grid-pattern"></div>
+    <div class="hero-glow"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge reveal">
+      <span class="badge-pulse"></span>
+      CONECTANDO · PROTEGENDO · APROXIMANDO
+    </div>
+
+    <h1 class="hero-title">
+      <span class="title-line" style="animation-delay:0.2s">SOLUÇÕES EM</span>
+      <span class="title-line title-accent" style="animation-delay:0.4s">RADIOCOMUNICAÇÃO</span>
+      <span class="title-line title-stroke" style="animation-delay:0.6s">PROFISSIONAL</span>
+    </h1>
+
+    <p class="hero-sub">
+      Comunicação eficiente, segurança e conectividade inteligente para sua operação. 
+      Presença em todo lugar com precisão que importa.
+    </p>
+
+    <div class="hero-actions">
+      <a href="/contato" class="btn btn-primary">
+        <span>Solicitar Orçamento</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 14 0"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+      <a href="/solucoes" class="btn btn-outline">Nossas Soluções</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+        </div>
+        <div>
+          <strong>Comunicação Eficiente</strong>
+          <span>Sem falhas, sem interrupções</span>
+        </div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <div>
+          <strong>Segurança e Confiança</strong>
+          <span>Tecnologia de ponta</span>
+        </div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        </div>
+        <div>
+          <strong>Presença em Todo Lugar</strong>
+          <span>Cobertura total</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <div class="scroll-line"></div>
+    <span>SCROLL</span>
+  </div>
+</section>
+
+<style>
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--navy-dark);
+}
+
+/* Background */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse 900px 700px at 70% 30%, rgba(0, 102, 255, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 600px 500px at 20% 80%, rgba(0, 102, 255, 0.06) 0%, transparent 50%),
+    linear-gradient(180deg, var(--navy-dark) 0%, var(--navy) 100%);
+}
+.hero-grid-pattern {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(0, 102, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 102, 255, 0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 40%, black 20%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 80% at 50% 40%, black 20%, transparent 70%);
+}
+.hero-glow {
+  position: absolute;
+  top: 20%;
+  right: 10%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(0, 102, 255, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(80px);
+  animation: glowPulse 6s ease-in-out infinite alternate;
+}
+@keyframes glowPulse {
+  0% { opacity: 0.5; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Content */
+.hero-content {
+  position: relative;
+  z-index: 10;
+  padding: 10rem 1.5rem 4rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Badge */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--blue);
+  border: 1px solid rgba(0, 102, 255, 0.3);
+  padding: 0.4rem 1.2rem;
+  border-radius: var(--radius-full);
+  margin-bottom: 2.5rem;
+  opacity: 0;
+  animation: fadeUp 0.8s var(--ease-out) 0.1s forwards;
+}
+.badge-pulse {
+  width: 7px;
+  height: 7px;
+  background: var(--blue);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+  box-shadow: 0 0 8px rgba(0, 102, 255, 0.5);
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.7); }
+}
+
+/* Title */
+.hero-title {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font);
+  font-size: clamp(2.8rem, 6.5vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  margin: 0 0 2rem;
+  color: var(--white);
+}
+.title-line {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.8s var(--ease-out) forwards;
+}
+.title-accent {
+  color: var(--blue);
+}
+.title-stroke {
+  -webkit-text-stroke: 1.5px var(--white);
+  color: transparent;
+}
+@keyframes fadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Subtitle */
+.hero-sub {
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  font-weight: 400;
+  color: var(--text-on-dark);
+  line-height: 1.7;
+  max-width: 540px;
+  margin-bottom: 2.5rem;
+  opacity: 0;
+  animation: fadeUp 0.8s var(--ease-out) 0.7s forwards;
+}
+
+/* Actions */
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeUp 0.8s var(--ease-out) 0.85s forwards;
+}
+
+/* Stats */
+.hero-stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 4rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border-dark);
+  opacity: 0;
+  animation: fadeUp 0.8s var(--ease-out) 1s forwards;
+}
+.stat {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+.stat-icon {
+  width: 40px;
+  height: 40px;
+  background: var(--blue-glow);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid rgba(0, 102, 255, 0.2);
+}
+.stat-icon svg {
+  stroke: var(--blue);
+}
+.stat strong {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--white);
+  letter-spacing: 0.3px;
+  margin-bottom: 2px;
+}
+.stat span {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+.stat-divider {
+  width: 1px;
+  background: var(--border-dark);
+  align-self: stretch;
+}
+
+/* Scroll hint */
+.hero-scroll {
+  position: absolute;
+  bottom: 3rem;
+  right: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  z-index: 10;
+  opacity: 0;
+  animation: fadeIn 1s var(--ease) 1.5s forwards;
+}
+.scroll-line {
+  width: 1px;
+  height: 50px;
+  background: linear-gradient(to bottom, var(--blue), transparent);
+  animation: scrollAnim 2s ease infinite;
+}
+@keyframes scrollAnim {
+  0% { transform: scaleY(0); transform-origin: top; }
+  50% { transform: scaleY(1); transform-origin: top; }
+  51% { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+.hero-scroll span {
+  font-family: var(--font);
+  font-size: 0.5rem;
+  letter-spacing: 3px;
+  color: var(--text-muted);
+  writing-mode: vertical-rl;
+}
+@keyframes fadeIn { to { opacity: 1; } }
+
+/* Mobile */
+@media (max-width: 900px) {
+  .hero-scroll { display: none; }
+  .hero-stats { flex-direction: column; gap: 1.25rem; }
+  .stat-divider { width: 100%; height: 1px; }
+}
+@media (max-width: 768px) {
+  .hero { min-height: auto; padding-top: 1rem; }
+  .hero-content { padding: 7rem 1.25rem 3.5rem; }
+  .hero-badge { margin-bottom: 1.5rem; font-size: 0.58rem; padding: 0.35rem 0.85rem; letter-spacing: 2px; }
+  .hero-title { font-size: clamp(2rem, 9vw, 2.8rem); letter-spacing: -0.5px; margin-bottom: 1.25rem; }
+  .title-stroke { -webkit-text-stroke-width: 1px; }
+  .hero-sub { font-size: 0.95rem; max-width: 300px; margin-bottom: 1.75rem; }
+  .hero-actions { flex-direction: column; gap: 0.85rem; width: 100%; }
+  .hero-stats { margin-top: 2.5rem; padding-top: 2rem; }
+  .hero-glow { width: 250px; height: 250px; top: 10%; right: -5%; }
+}
+</style>

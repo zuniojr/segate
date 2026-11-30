@@ -1,0 +1,242 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import FloatingCTA from '../components/FloatingCTA.astro';
+---
+
+<Layout
+  title="Sobre Nós | SEGAT Radiocomunicação"
+  description="Conheça a SEGAT Radiocomunicação: referência em soluções profissionais de comunicação por rádio, com expertise em equipamentos de alta performance."
+>
+  <Nav slot="nav" />
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg" aria-hidden="true">
+      <div class="page-hero-gradient"></div>
+      <div class="page-hero-grid"></div>
+    </div>
+    <div class="container page-hero-content">
+      <span class="eyebrow eyebrow-light">Quem Somos</span>
+      <h1 class="page-hero-title">Sobre a <span class="accent">SEGAT</span></h1>
+      <p class="page-hero-sub">Referência em soluções de radiocomunicação profissional.</p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="page-content">
+    <div class="container">
+      <div class="content-grid">
+        <div class="content-main">
+          <h2>Nossa <span class="accent">História</span></h2>
+          <p>A SEGAT Radiocomunicação é uma empresa especializada em soluções completas de comunicação por rádio, atendendo operações que exigem confiabilidade, segurança e eficiência.</p>
+          <p>Com experiência no mercado de radiocomunicação, oferecemos desde a consultoria técnica inicial até a implantação completa de sistemas de comunicação, incluindo fornecimento de equipamentos, instalação de repetidoras, treinamento de equipes e suporte técnico contínuo.</p>
+          
+          <h2>Nossa <span class="accent">Missão</span></h2>
+          <p>Garantir comunicação eficiente, segurança operacional e conectividade inteligente para nossos clientes, proporcionando soluções que conectam, protegem e aproximam.</p>
+          
+          <h2>Nossos <span class="accent">Valores</span></h2>
+          <div class="values-grid">
+            <div class="value-item">
+              <div class="value-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+              </div>
+              <h4>Comunicação Eficiente</h4>
+              <p>Garantimos a melhor qualidade de áudio e estabilidade de sinal em todas as condições.</p>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h4>Segurança e Confiança</h4>
+              <p>Priorizamos a segurança em cada solução que entregamos aos nossos clientes.</p>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+              </div>
+              <h4>Conectividade Inteligente</h4>
+              <p>Soluções tecnológicas que se adaptam à realidade de cada operação.</p>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09"/></svg>
+              </div>
+              <h4>Precisão que Importa</h4>
+              <p>Atenção aos detalhes técnicos que fazem a diferença no resultado final.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="content-sidebar">
+          <div class="sidebar-card">
+            <h4>Fale Conosco</h4>
+            <p>Precisa de uma solução em radiocomunicação? Entre em contato com a nossa equipe.</p>
+            <a href="/contato" class="btn btn-primary" style="width:100%;">Solicitar Orçamento</a>
+          </div>
+          <div class="sidebar-card sidebar-dark">
+            <div class="sidebar-stat">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Conectando · Protegendo · Aproximando</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+  <FloatingCTA />
+</Layout>
+
+<style>
+/* Page Hero */
+.page-hero {
+  position: relative;
+  padding: 10rem 0 5rem;
+  background: var(--navy-dark);
+  overflow: hidden;
+}
+.page-hero-bg { position: absolute; inset: 0; pointer-events: none; }
+.page-hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse 600px 400px at 30% 50%, rgba(0, 102, 255, 0.1) 0%, transparent 60%),
+    linear-gradient(180deg, var(--navy-dark) 0%, var(--navy) 100%);
+}
+.page-hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(0, 102, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 102, 255, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 20%, transparent 70%);
+}
+.page-hero-content {
+  position: relative;
+  z-index: 1;
+}
+.page-hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+.page-hero-sub {
+  font-size: 1.1rem;
+  color: var(--text-on-dark);
+  max-width: 500px;
+}
+
+/* Content */
+.page-content {
+  padding: 5rem 0;
+  background: var(--white);
+}
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 4rem;
+  align-items: flex-start;
+}
+.content-main h2 {
+  font-size: 1.5rem;
+  margin: 2.5rem 0 1rem;
+  color: var(--navy);
+}
+.content-main h2:first-child { margin-top: 0; }
+.content-main p {
+  font-size: 0.95rem;
+  color: var(--gray-500);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+.accent { color: var(--blue); }
+
+/* Values */
+.values-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.value-item {
+  background: var(--white-off);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+.value-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--blue-glow);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(0, 102, 255, 0.12);
+}
+.value-icon svg { stroke: var(--blue); }
+.value-item h4 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.5rem;
+}
+.value-item p {
+  font-size: 0.82rem;
+  color: var(--gray-400);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Sidebar */
+.sidebar-card {
+  background: var(--white-off);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+.sidebar-card h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.75rem;
+}
+.sidebar-card p {
+  font-size: 0.85rem;
+  color: var(--gray-400);
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
+}
+.sidebar-dark {
+  background: var(--navy);
+  border-color: transparent;
+}
+.sidebar-stat {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.sidebar-stat svg { stroke: var(--blue); flex-shrink: 0; }
+.sidebar-stat span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-on-dark);
+  letter-spacing: 1px;
+}
+
+@media (max-width: 900px) {
+  .content-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .values-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .page-hero { padding: 7rem 0 3.5rem; }
+  .page-content { padding: 3.5rem 0; }
+}
+</style>

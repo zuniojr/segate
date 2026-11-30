@@ -1,0 +1,70 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  showNav?: boolean;
+  showFooter?: boolean;
+}
+
+const { title, description, showNav = true, showFooter = true } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    
+    <link rel="canonical" href={canonicalURL.href} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
+    <!-- Open Graph -->
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalURL.href} />
+    <meta property="og:site_name" content="SEGAT Radiocomunicação" />
+    <meta property="og:image" content="https://segatradiocomunicacao.com.br/images/og-segat.png" />
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "SEGAT Radiocomunicação",
+        "description": "Soluções profissionais em radiocomunicação. Conectando, protegendo e aproximando.",
+        "@id": "https://segatradiocomunicacao.com.br/#website",
+        "url": "https://segatradiocomunicacao.com.br/",
+        "image": "https://segatradiocomunicacao.com.br/images/og-segat.png"
+      }
+    </script>
+  </head>
+  <body>
+    {showNav && <slot name="nav" />}
+    <slot />
+    {showFooter && <slot name="footer" />}
+
+    <script>
+      // Scroll reveal
+      const setupReveal = () => {
+        const reveals = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+        reveals.forEach(el => observer.observe(el));
+      };
+      document.addEventListener('DOMContentLoaded', setupReveal);
+    </script>
+  </body>
+</html>

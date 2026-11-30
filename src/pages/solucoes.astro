@@ -1,0 +1,298 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import FloatingCTA from '../components/FloatingCTA.astro';
+---
+
+<Layout
+  title="Soluções em Radiocomunicação | SEGAT Radiocomunicação"
+  description="Conheça nossas soluções: rádios comunicadores, sistemas de repetidoras, manutenção, consultoria técnica, locação de equipamentos e acessórios."
+>
+  <Nav slot="nav" />
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg" aria-hidden="true">
+      <div class="page-hero-gradient"></div>
+      <div class="page-hero-grid"></div>
+    </div>
+    <div class="container page-hero-content">
+      <span class="eyebrow eyebrow-light">Soluções</span>
+      <h1 class="page-hero-title">Soluções em <span class="accent">Radiocomunicação</span></h1>
+      <p class="page-hero-sub">Equipamentos e serviços para garantir comunicação eficiente na sua operação.</p>
+    </div>
+  </section>
+
+  <!-- Solutions Grid -->
+  <section class="page-solutions">
+    <div class="container">
+      <div class="sol-detail-grid">
+        <article class="sol-detail-card">
+          <div class="sol-detail-header">
+            <div class="sol-detail-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="14" r="4"/><line x1="12" y1="6" x2="12.01" y2="6"/></svg>
+            </div>
+            <span class="sol-detail-num">01</span>
+          </div>
+          <h2>Rádios Comunicadores</h2>
+          <p>Oferecemos uma linha completa de rádios comunicadores profissionais das melhores marcas do mercado. Equipamentos com alcance estendido, durabilidade extrema, certificação IP67 e qualidade de áudio superior para operações em campo, indústrias, eventos, segurança e logística.</p>
+          <ul class="sol-features">
+            <li>Rádios analógicos e digitais</li>
+            <li>Modelos portáteis e veiculares</li>
+            <li>Certificação de resistência IP67</li>
+            <li>Áudio HD com cancelamento de ruído</li>
+          </ul>
+        </article>
+
+        <article class="sol-detail-card">
+          <div class="sol-detail-header">
+            <div class="sol-detail-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.4"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.4"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+            </div>
+            <span class="sol-detail-num">02</span>
+          </div>
+          <h2>Sistemas de Repetidoras</h2>
+          <p>Ampliamos a cobertura da sua comunicação com sistemas de repetidoras digitais e analógicas. Projeto, instalação e manutenção de torres e repetidoras que garantem sinal forte e estável, mesmo em áreas de difícil acesso geográfico.</p>
+          <ul class="sol-features">
+            <li>Repetidoras digitais DMR</li>
+            <li>Ampliação de cobertura</li>
+            <li>Projeto de link de rádio</li>
+            <li>Instalação e manutenção</li>
+          </ul>
+        </article>
+
+        <article class="sol-detail-card">
+          <div class="sol-detail-header">
+            <div class="sol-detail-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4"/></svg>
+            </div>
+            <span class="sol-detail-num">03</span>
+          </div>
+          <h2>Manutenção e Suporte</h2>
+          <p>Assistência técnica especializada para equipamentos de radiocomunicação. Realizamos manutenção preventiva e corretiva, garantindo a máxima disponibilidade e vida útil dos seus equipamentos.</p>
+          <ul class="sol-features">
+            <li>Manutenção preventiva programada</li>
+            <li>Reparo e diagnóstico técnico</li>
+            <li>Substituição de peças originais</li>
+            <li>Suporte técnico remoto e presencial</li>
+          </ul>
+        </article>
+
+        <article class="sol-detail-card">
+          <div class="sol-detail-header">
+            <div class="sol-detail-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <span class="sol-detail-num">04</span>
+          </div>
+          <h2>Consultoria Técnica</h2>
+          <p>Análise completa das suas necessidades de comunicação, dimensionamento de equipamentos e projeto personalizado de cobertura de rádio. Estudamos a topografia, o ambiente e as particularidades da sua operação para entregar a solução ideal.</p>
+          <ul class="sol-features">
+            <li>Estudo de cobertura RF</li>
+            <li>Dimensionamento de equipamentos</li>
+            <li>Projeto de comunicação integrada</li>
+            <li>Treinamento de equipes</li>
+          </ul>
+        </article>
+
+        <article class="sol-detail-card">
+          <div class="sol-detail-header">
+            <div class="sol-detail-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <span class="sol-detail-num">05</span>
+          </div>
+          <h2>Locação de Equipamentos</h2>
+          <p>Aluguel de rádios comunicadores para eventos, obras, operações temporárias e demandas sazonais. Equipamentos profissionais programados e prontos para uso imediato, com suporte técnico incluso.</p>
+          <ul class="sol-features">
+            <li>Eventos e shows</li>
+            <li>Obras e construção civil</li>
+            <li>Operações de segurança</li>
+            <li>Suporte técnico incluso</li>
+          </ul>
+        </article>
+
+        <article class="sol-detail-card">
+          <div class="sol-detail-header">
+            <div class="sol-detail-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <span class="sol-detail-num">06</span>
+          </div>
+          <h2>Acessórios e Peças</h2>
+          <p>Linha completa de acessórios originais e compatíveis: fones de ouvido com PTT, baterias de longa duração, antenas, carregadores múltiplos, clips, cases e peças de reposição para todos os modelos.</p>
+          <ul class="sol-features">
+            <li>Fones e microfones PTT</li>
+            <li>Baterias e carregadores</li>
+            <li>Antenas e conectores</li>
+            <li>Cases e acessórios de proteção</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="sol-cta">
+        <h3>Precisa de ajuda para escolher a solução ideal?</h3>
+        <p>Nossa equipe técnica está pronta para entender sua necessidade e indicar o melhor caminho.</p>
+        <a href="/contato" class="btn btn-primary">
+          <span>Falar com Especialista</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 14 0"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+  <FloatingCTA />
+</Layout>
+
+<style>
+/* Page Hero (shared) */
+.page-hero {
+  position: relative;
+  padding: 10rem 0 5rem;
+  background: var(--navy-dark);
+  overflow: hidden;
+}
+.page-hero-bg { position: absolute; inset: 0; pointer-events: none; }
+.page-hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(ellipse 600px 400px at 70% 40%, rgba(0, 102, 255, 0.1) 0%, transparent 60%),
+    linear-gradient(180deg, var(--navy-dark) 0%, var(--navy) 100%);
+}
+.page-hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(0, 102, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 102, 255, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 20%, transparent 70%);
+}
+.page-hero-content { position: relative; z-index: 1; }
+.page-hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+.page-hero-sub {
+  font-size: 1.1rem;
+  color: var(--text-on-dark);
+  max-width: 500px;
+}
+.accent { color: var(--blue); }
+
+/* Solutions Detail */
+.page-solutions {
+  padding: 5rem 0;
+  background: var(--white);
+}
+.sol-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+.sol-detail-card {
+  background: var(--white-off);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  transition: transform 0.3s var(--ease), box-shadow 0.3s;
+}
+.sol-detail-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 40px rgba(11, 29, 58, 0.08);
+}
+.sol-detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+.sol-detail-icon {
+  width: 56px;
+  height: 56px;
+  background: var(--blue-glow);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0, 102, 255, 0.12);
+}
+.sol-detail-icon svg { stroke: var(--blue); }
+.sol-detail-num {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--blue);
+  opacity: 0.4;
+}
+.sol-detail-card h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 1rem;
+}
+.sol-detail-card p {
+  font-size: 0.9rem;
+  color: var(--gray-500);
+  line-height: 1.75;
+  margin-bottom: 1.25rem;
+}
+.sol-features {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+.sol-features li {
+  font-size: 0.82rem;
+  color: var(--gray-400);
+  padding-left: 1.25rem;
+  position: relative;
+}
+.sol-features li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--blue);
+  opacity: 0.5;
+}
+
+/* CTA */
+.sol-cta {
+  background: var(--navy);
+  border-radius: var(--radius-xl);
+  padding: 3.5rem;
+  text-align: center;
+}
+.sol-cta h3 {
+  font-size: 1.5rem;
+  color: var(--white);
+  margin-bottom: 0.75rem;
+}
+.sol-cta p {
+  font-size: 0.95rem;
+  color: var(--text-on-dark);
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .page-hero { padding: 7rem 0 3.5rem; }
+  .page-solutions { padding: 3.5rem 0; }
+  .sol-detail-grid { grid-template-columns: 1fr; }
+  .sol-detail-card { padding: 1.75rem; }
+  .sol-features { grid-template-columns: 1fr; }
+  .sol-cta { padding: 2.5rem 1.5rem; }
+  .sol-cta h3 { font-size: 1.2rem; }
+}
+</style>
