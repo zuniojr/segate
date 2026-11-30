@@ -11,8 +11,8 @@ const { activePath = '/' } = Astro.props;
 <header class="segat-header" id="main-nav">
   <div class="segat-nav-inner">
     <!-- Brand Logo -->
-    <a href="/" class="segat-nav-brand" aria-label="SEGAT Radiocomunicação">
-      <Logo variant="full" height={34} />
+    <a href="/" class="segat-nav-brand" aria-label="SEGATE Radiocomunicação">
+      <Logo variant="full" height={42} />
     </a>
 
     <!-- Desktop Navigation Links -->
@@ -21,7 +21,7 @@ const { activePath = '/' } = Astro.props;
         INÍCIO
       </a>
       <a href="/sobre" class={`nav-item ${activePath === '/sobre' ? 'active' : ''}`}>
-        A SEGAT
+        A SEGATE
       </a>
       <a href="/solucoes" class={`nav-item ${activePath === '/solucoes' ? 'active' : ''}`}>
         SOLUÇÕES
@@ -55,7 +55,7 @@ const { activePath = '/' } = Astro.props;
   <div class="segat-mobile-drawer" id="mobile-drawer">
     <div class="mobile-drawer-inner">
       <a href="/" class={`mobile-link ${activePath === '/' ? 'active' : ''}`}>INÍCIO</a>
-      <a href="/sobre" class={`mobile-link ${activePath === '/sobre' ? 'active' : ''}`}>A SEGAT</a>
+      <a href="/sobre" class={`mobile-link ${activePath === '/sobre' ? 'active' : ''}`}>A SEGATE</a>
       <a href="/solucoes" class={`mobile-link ${activePath === '/solucoes' ? 'active' : ''}`}>SOLUÇÕES</a>
       <a href="/produtos" class={`mobile-link ${activePath === '/produtos' ? 'active' : ''}`}>PRODUTOS</a>
       <a href="/servicos" class={`mobile-link ${activePath === '/servicos' ? 'active' : ''}`}>SERVIÇOS</a>

@@ -1,5 +1,5 @@
 ---
-import '../styles/global.css';
+import "../styles/global.css";
 
 interface Props {
   title: string;
@@ -7,13 +7,16 @@ interface Props {
   activePath?: string;
 }
 
-const { 
-  title = "SEGAT Radiocomunicação | Conectando, Protegendo e Aproximando", 
+const {
+  title = "SEGATE Radiocomunicação | Conectando, Protegendo e Aproximando",
   description = "Soluções completas em radiocomunicação para empresas que não podem parar. Equipamentos, repetidoras, locação, manutenção e suporte especializado.",
-  activePath = '/'
+  activePath = "/",
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://segatradiocomunicacao.com.br');
+const canonicalURL = new URL(
+  Astro.url.pathname,
+  Astro.site || "https://segateradiocomunicacao.com.br",
+);
 ---
 
 <!doctype html>
@@ -23,12 +26,15 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://segatrad
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
     <title>{title}</title>
-    
+
     <link rel="canonical" href={canonicalURL.href} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Open Graph -->
     <meta property="og:locale" content="pt_BR" />
@@ -36,20 +42,23 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://segatrad
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL.href} />
-    <meta property="og:site_name" content="SEGAT Radiocomunicação" />
-    <meta property="og:image" content="https://segatradiocomunicacao.com.br/images/hero-reference.png" />
+    <meta property="og:site_name" content="SEGATE Radiocomunicação" />
+    <meta
+      property="og:image"
+      content="https://segateradiocomunicacao.com.br/images/hero-reference.png"
+    />
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": "SEGAT Radiocomunicação",
+        "name": "SEGATE Radiocomunicação",
         "slogan": "Conectando · Protegendo · Aproximando",
         "description": "Soluções completas em radiocomunicação para empresas que não podem parar. Venda, locação, projetos e manutenção técnica de rádios e repetidoras.",
-        "@id": "https://segatradiocomunicacao.com.br/#empresa",
-        "url": "https://segatradiocomunicacao.com.br/",
-        "image": "https://segatradiocomunicacao.com.br/images/hero-reference.png",
+        "@id": "https://segateradiocomunicacao.com.br/#empresa",
+        "url": "https://segateradiocomunicacao.com.br/",
+        "image": "https://segateradiocomunicacao.com.br/images/hero-reference.png",
         "priceRange": "$$"
       }
     </script>
@@ -64,20 +73,23 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://segatrad
     <script>
       // Scroll reveal observer
       const initReveal = () => {
-        const reveals = document.querySelectorAll('.reveal');
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('visible');
-              observer.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+        const reveals = document.querySelectorAll(".reveal");
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: "0px 0px -40px 0px" },
+        );
 
-        reveals.forEach(el => observer.observe(el));
+        reveals.forEach((el) => observer.observe(el));
       };
 
-      document.addEventListener('DOMContentLoaded', initReveal);
+      document.addEventListener("DOMContentLoaded", initReveal);
     </script>
   </body>
 </html>

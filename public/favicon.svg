@@ -1,5 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#0B1D3A"/>
-  <path d="M32 10C20.954 10 12 18.954 12 30s8.954 20 20 20c4.5 0 8.65-1.49 12-4l-4-4.5a13.9 13.9 0 01-8 2.5c-7.73 0-14-6.27-14-14 0-7.73 6.27-14 14-14 3.1 0 5.95 1.01 8.27 2.72L44.3 14.5A19.9 19.9 0 0032 10z" fill="#0066FF"/>
-  <path d="M38 24c-1.1 0-2 .9-2 2v3h-6v6h6v3c0 1.1.9 2 2 2h4v-6h-4v-4h4v-6h-4z" fill="#0066FF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" fill="none">
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0066FF" />
+      <stop offset="100%" stop-color="#0047B3" />
+    </linearGradient>
+    <linearGradient id="lightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3385FF" />
+      <stop offset="100%" stop-color="#0066FF" />
+    </linearGradient>
+  </defs>
+  <!-- Hexagonal S shape -->
+  <path d="M50 4 L88 26 L88 50 L64 36 L64 28 L50 20 L26 34 L26 50 L12 42 L12 26 Z" fill="url(#lightGrad)" />
+  <path d="M26 42 L64 36 L64 62 L38 78 L26 71 Z" fill="url(#blueGrad)" />
+  <path d="M50 116 L12 94 L12 70 L36 84 L36 92 L50 100 L74 86 L74 70 L88 78 L88 94 Z" fill="url(#blueGrad)" />
+  <path d="M74 78 L36 84 L36 58 L62 42 L74 49 Z" fill="url(#lightGrad)" />
 </svg>
