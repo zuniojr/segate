@@ -1,44 +1,46 @@
 ---
 interface Props {
-  variant?: 'full' | 'icon' | 'white';
+  variant?: "full" | "icon" | "white";
   height?: number;
   class?: string;
 }
 
-const { height = 42, class: className = '' } = Astro.props;
+const { height = 42, class: className = "" } = Astro.props;
 ---
 
 <div class={`segat-logo-img-wrap ${className}`}>
-  <img 
-    src="/images/logo-segate.png" 
-    alt="SEGATE Radiocomunicação" 
+  <img
+    src="/images/logo-segate.png"
+    alt="SEGATE Radiocomunicação"
     class="segat-logo-img"
     style={`height: ${height}px; width: auto;`}
   />
 </div>
 
 <style>
-.segat-logo-img-wrap {
-  display: inline-flex;
-  align-items: center;
-  user-select: none;
-}
-
-.segat-logo-img {
-  display: block;
-  object-fit: contain;
-  transition: transform 0.25s ease, filter 0.25s ease;
-}
-
-.segat-logo-img-wrap:hover .segat-logo-img {
-  transform: scale(1.02);
-  filter: drop-shadow(0 0 12px rgba(0, 102, 255, 0.35));
-}
-
-@media (max-width: 768px) {
-  .segat-logo-img {
-    max-height: 34px;
-    width: auto !important;
+  .segat-logo-img-wrap {
+    display: inline-flex;
+    align-items: center;
+    user-select: none;
   }
-}
+
+  .segat-logo-img {
+    display: block;
+    object-fit: contain;
+    transition:
+      transform 0.25s ease,
+      filter 0.25s ease;
+  }
+
+  .segat-logo-img-wrap:hover .segat-logo-img {
+    transform: scale(1.02);
+    filter: drop-shadow(0 0 12px rgba(0, 102, 255, 0.35));
+  }
+
+  @media (max-width: 768px) {
+    .segat-logo-img {
+      max-height: 34px;
+      width: auto !important;
+    }
+  }
 </style>
