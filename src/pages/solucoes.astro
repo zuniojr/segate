@@ -389,9 +389,26 @@ import FloatingCTA from '../components/FloatingCTA.astro';
 /* Section 1: Soluções */
 .sol-page-body {
   padding: 5.5rem 0 6rem;
-  background: #000B24;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  background: #FFFFFF;
+  color: #0B1D3A;
+  border-bottom: 1px solid rgba(11, 29, 58, 0.08);
   scroll-margin-top: 5rem;
+}
+
+.sol-page-body .section-block-head .eyebrow-label {
+  color: #0066FF;
+}
+
+.sol-page-body .section-block-head .section-headline {
+  color: #0B1D3A;
+}
+
+.sol-page-body .section-block-head .section-headline .highlight {
+  color: #0066FF;
+}
+
+.sol-page-body .section-block-head .section-lead {
+  color: #334155;
 }
 
 .sol-page-cards {
@@ -401,17 +418,19 @@ import FloatingCTA from '../components/FloatingCTA.astro';
 }
 
 .sol-item-card {
-  background: #07132B;
-  border: 1px solid rgba(0, 102, 255, 0.18);
+  background: #F8FAFC;
+  border: 1px solid rgba(11, 29, 58, 0.1);
   border-radius: 16px;
   padding: 2.8rem;
-  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 10px 28px rgba(11, 29, 58, 0.06);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
 }
 
 .sol-item-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(0, 102, 255, 0.45);
-  box-shadow: 0 15px 40px rgba(0, 102, 255, 0.16);
+  background: #FFFFFF;
+  border-color: rgba(0, 102, 255, 0.4);
+  box-shadow: 0 16px 38px rgba(0, 102, 255, 0.14);
 }
 
 .sol-item-header {
@@ -427,7 +446,7 @@ import FloatingCTA from '../components/FloatingCTA.astro';
   font-weight: 700;
   letter-spacing: 1.5px;
   color: #0066FF;
-  background: rgba(0, 102, 255, 0.12);
+  background: rgba(0, 102, 255, 0.08);
   border: 1px solid rgba(0, 102, 255, 0.25);
   padding: 0.35rem 0.8rem;
   border-radius: 4px;
@@ -437,19 +456,19 @@ import FloatingCTA from '../components/FloatingCTA.astro';
   font-family: 'Sora', sans-serif;
   font-size: 0.76rem;
   font-weight: 800;
-  color: rgba(255, 255, 255, 0.25);
+  color: rgba(11, 29, 58, 0.25);
   letter-spacing: 2px;
 }
 
 .sol-item-card h3 {
   font-size: 1.45rem;
-  color: #FFFFFF;
+  color: #0B1D3A;
   margin-bottom: 0.85rem;
 }
 
 .sol-item-card p {
   font-size: 0.94rem;
-  color: rgba(255, 255, 255, 0.72);
+  color: #334155;
   line-height: 1.7;
   margin-bottom: 1.8rem;
 }
@@ -458,21 +477,21 @@ import FloatingCTA from '../components/FloatingCTA.astro';
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(11, 29, 58, 0.1);
   padding-top: 1.6rem;
 }
 
 .hl-box strong {
   display: block;
   font-size: 0.88rem;
-  color: #FFFFFF;
+  color: #0B1D3A;
   margin-bottom: 0.25rem;
 }
 
 .hl-box span {
   display: block;
   font-size: 0.78rem;
-  color: rgba(255, 255, 255, 0.62);
+  color: #475569;
   line-height: 1.45;
 }
 
