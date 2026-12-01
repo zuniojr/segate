@@ -23,6 +23,9 @@ const { activePath = '/' } = Astro.props;
       <a href="/solucoes" class={`nav-item ${activePath === '/solucoes' ? 'active' : ''}`}>
         SOLUÇÕES
       </a>
+      <a href="/blog" class={`nav-item ${activePath === '/blog' ? 'active' : ''}`}>
+        BLOG
+      </a>
     </nav>
 
     <!-- Header CTA -->
@@ -44,6 +47,7 @@ const { activePath = '/' } = Astro.props;
     <div class="mobile-drawer-inner">
       <a href="/sobre" class={`mobile-link ${activePath === '/sobre' ? 'active' : ''}`}>SOBRE</a>
       <a href="/solucoes" class={`mobile-link ${activePath === '/solucoes' ? 'active' : ''}`}>SOLUÇÕES</a>
+      <a href="/blog" class={`mobile-link ${activePath === '/blog' ? 'active' : ''}`}>BLOG</a>
       <a href="/contato" class="mobile-btn-cta">FALE CONOSCO</a>
     </div>
   </div>
@@ -91,6 +95,7 @@ const { activePath = '/' } = Astro.props;
   display: flex;
   align-items: center;
   gap: 2.2rem;
+  margin-left: auto;
 }
 
 .nav-item {

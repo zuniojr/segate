@@ -1,0 +1,286 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import FloatingCTA from '../components/FloatingCTA.astro';
+---
+
+<Layout
+  title="Blog & Conteúdo Técnico | SEGATE Radiocomunicação"
+  description="Artigos técnicos, guias e boas práticas sobre radiocomunicação profissional, tecnologia digital DMR, regularização Anatel e manutenção de equipamentos."
+  activePath="/blog"
+>
+  <Nav slot="nav" activePath="/blog" />
+
+  <!-- Hero -->
+  <section class="blog-hero">
+    <div class="blog-hero-glow" aria-hidden="true"></div>
+    <div class="container blog-hero-content">
+      <span class="eyebrow-label">BLOG TÉCNICO SEGATE</span>
+      <h1 class="section-headline">
+        Conhecimento que fortalece sua <span class="highlight">comunicação</span>.
+      </h1>
+      <p class="section-lead">
+        Guias práticos, normas regulatórias e orientações de engenharia para extrair máxima eficiência, alcance e segurança dos seus sistemas de radiocomunicação.
+      </p>
+    </div>
+  </section>
+
+  <!-- Articles Grid -->
+  <section class="blog-body-section">
+    <div class="container">
+      <div class="blog-grid">
+        <!-- Article 1 -->
+        <article class="blog-card reveal">
+          <div class="blog-card-top">
+            <span class="blog-cat">TECNOLOGIA DMR</span>
+            <span class="blog-read-time">Leitura técnica</span>
+          </div>
+          <h2>Rádio Digital DMR vs. Analógico: quando vale a pena migrar?</h2>
+          <p>
+            Entenda como a tecnologia TDMA divide uma única frequência licenciada em dois canais de voz simultâneos, reduz ruídos industriais e amplia a autonomia das baterias em turnos longos.
+          </p>
+          <ul class="blog-points">
+            <li>Dobro de capacidade de canais sem novas outorgas</li>
+            <li>Clareza de áudio superior até no limite da cobertura</li>
+            <li>Criptografia nativa contra interceptação externa</li>
+          </ul>
+          <a href="/solucoes#produtos" class="blog-link">
+            <span>Ver equipamentos DMR</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="blog-card reveal reveal-delay-1">
+          <div class="blog-card-top">
+            <span class="blog-cat">REGULATÓRIO</span>
+            <span class="blog-read-time">Conformidade</span>
+          </div>
+          <h2>Por que a homologação e licença Anatel são indispensáveis para sua frota</h2>
+          <p>
+            Operar rádios profissionais sem registro de frequência expõe a empresa a interferências prejudiciais, multas e apreensão de equipamentos em fiscalizações.
+          </p>
+          <ul class="blog-points">
+            <li>Frequências exclusivas livres de interferências</li>
+            <li>Segurança jurídica com emissão de ART técnica</li>
+            <li>Equipamentos certificados para potência nominal real</li>
+          </ul>
+          <a href="/solucoes#servicos" class="blog-link">
+            <span>Conhecer assessoria Anatel</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="blog-card reveal reveal-delay-2">
+          <div class="blog-card-top">
+            <span class="blog-cat">ENGENHARIA RF</span>
+            <span class="blog-read-time">Infraestrutura</span>
+          </div>
+          <h2>Como eliminar zonas de sombra em galpões metálicos e subsolos</h2>
+          <p>
+            Estruturas de aço e concreto atenuam sinais de rádio frequência. Saiba como o posicionamento estratégico de repetidoras, antenas direcionais e cabeamento adequado resolve falhas de cobertura.
+          </p>
+          <ul class="blog-points">
+            <li>Estudo de visada e cálculo de atenuação de sinal</li>
+            <li>Dimensionamento de cabos coaxiais de baixa perda</li>
+            <li>Sistemas redundantes com nobreak para operação 24/7</li>
+          </ul>
+          <a href="/solucoes#solucoes" class="blog-link">
+            <span>Explorar sistemas de repetidoras</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Article 4 -->
+        <article class="blog-card reveal">
+          <div class="blog-card-top">
+            <span class="blog-cat">MANUTENÇÃO</span>
+            <span class="blog-read-time">Boas práticas</span>
+          </div>
+          <h2>Checklist de manutenção preventiva para aumentar a vida útil dos rádios HT</h2>
+          <p>
+            Pequenos cuidados diários com baterias de íons de lítio, conectores de antena, vedação IP67 e calibração periódica em bancada evitam paradas inesperadas em campo.
+          </p>
+          <ul class="blog-points">
+            <li>Aferição de potência e sensibilidade de recepção</li>
+            <li>Inspeção de vedação contra poeira e umidade</li>
+            <li>Substituição programada com peças originais</li>
+          </ul>
+          <a href="/contato" class="blog-link">
+            <span>Agendar avaliação técnica</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <CtaBanner />
+  <Footer slot="footer" />
+  <FloatingCTA />
+</Layout>
+
+<style>
+.blog-hero {
+  padding: 8.5rem 0 4.5rem;
+  background: radial-gradient(circle at 60% 30%, #001A4D 0%, #00081F 60%);
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.blog-hero-glow {
+  position: absolute;
+  top: 10%;
+  right: 15%;
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(0, 102, 255, 0.2) 0%, transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.blog-hero-content {
+  position: relative;
+  z-index: 10;
+  max-width: 840px;
+}
+
+.blog-body-section {
+  padding: 5.5rem 0 6rem;
+  background: #000B24;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.blog-card {
+  background: #07132B;
+  border: 1px solid rgba(0, 102, 255, 0.18);
+  border-radius: 16px;
+  padding: 2.4rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 102, 255, 0.45);
+  box-shadow: 0 15px 40px rgba(0, 102, 255, 0.16);
+}
+
+.blog-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.blog-cat {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #0066FF;
+  background: rgba(0, 102, 255, 0.12);
+  border: 1px solid rgba(0, 102, 255, 0.25);
+  padding: 0.32rem 0.75rem;
+  border-radius: 4px;
+}
+
+.blog-read-time {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.blog-card h2 {
+  font-size: 1.32rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #FFFFFF;
+  margin-bottom: 0.9rem;
+}
+
+.blog-card p {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+.blog-points {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  flex: 1;
+}
+
+.blog-points li {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.78);
+  padding-left: 1.15rem;
+  position: relative;
+}
+
+.blog-points li::before {
+  content: '▪';
+  position: absolute;
+  left: 0;
+  color: #0066FF;
+}
+
+.blog-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: 'Sora', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #0066FF;
+  text-decoration: none;
+  transition: gap 0.25s ease, color 0.25s ease;
+}
+
+.blog-link:hover {
+  color: #47A3FF;
+  gap: 0.85rem;
+}
+
+@media (max-width: 900px) {
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+  .blog-card {
+    padding: 2rem 1.5rem;
+  }
+}
+</style>
