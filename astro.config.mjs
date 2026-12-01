@@ -2,6 +2,6 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://segateradiocomunicacao.com.br',
+  site: 'https://www.segateradios.com',
   integrations: [sitemap()]
 });

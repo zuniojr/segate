@@ -7,8 +7,8 @@ import FloatingCTA from '../components/FloatingCTA.astro';
 ---
 
 <Layout
-  title="Soluções em Radiocomunicação | SEGATE"
-  description="Conheça todas as soluções da SEGATE: rádios comunicadores, sistemas de repetidoras DMR, estações móveis, locação de equipamentos e manutenção."
+  title="Soluções, Produtos e Serviços | SEGATE Radiocomunicação"
+  description="Conheça as soluções completas da SEGATE: rádios portáteis HT, transceptores veiculares, repetidoras DMR, locação de equipamentos, manutenção técnica e regularização Anatel."
   activePath="/solucoes"
 >
   <Nav slot="nav" activePath="/solucoes" />
@@ -17,19 +17,35 @@ import FloatingCTA from '../components/FloatingCTA.astro';
   <section class="sol-page-hero">
     <div class="sol-page-hero-glow" aria-hidden="true"></div>
     <div class="container sol-page-hero-content">
-      <span class="eyebrow-label">SOLUÇÕES COMPLETAS</span>
+      <span class="eyebrow-label">SOLUÇÕES, PRODUTOS & SERVIÇOS</span>
       <h1 class="section-headline">
-        Engenharia e tecnologia para sua <span class="highlight">operação crítica</span>.
+        Engenharia, equipamentos e suporte para sua <span class="highlight">operação crítica</span>.
       </h1>
       <p class="section-lead">
-        Conheça detalhadamente cada uma de nossas verticais de atendimento desenvolvidas para indústrias, segurança, logística, agronegócio e eventos.
+        Tudo o que sua empresa precisa em radiocomunicação profissional em um só lugar: projetos de cobertura, catálogo de rádios homologados Anatel, locação e assistência técnica especializada.
       </p>
+
+      <nav class="sol-quick-nav" aria-label="Atalhos da página">
+        <a href="#solucoes" class="quick-pill">01. Soluções Integradas</a>
+        <a href="#produtos" class="quick-pill">02. Catálogo de Produtos</a>
+        <a href="#servicos" class="quick-pill">03. Serviços Especializados</a>
+      </nav>
     </div>
   </section>
 
-  <!-- Detailed Sections -->
-  <section class="sol-page-body">
+  <!-- Section 1: Soluções -->
+  <section class="sol-page-body" id="solucoes">
     <div class="container">
+      <div class="section-block-head reveal">
+        <span class="eyebrow-label">VERTICAIS DE ATENDIMENTO</span>
+        <h2 class="section-headline">
+          Soluções em <span class="highlight">Radiocomunicação</span>
+        </h2>
+        <p class="section-lead">
+          Atendimento sob medida para indústrias, segurança privada, logística, agronegócio, construção civil e eventos.
+        </p>
+      </div>
+
       <div class="sol-page-cards">
         <!-- 01 -->
         <article class="sol-item-card reveal">
@@ -37,7 +53,7 @@ import FloatingCTA from '../components/FloatingCTA.astro';
             <span class="sol-pill">EQUIPAMENTOS</span>
             <span class="sol-idx">01</span>
           </div>
-          <h2>Rádios Portáteis (HT) de Alta Performance</h2>
+          <h3>Rádios Portáteis (HT) de Alta Performance</h3>
           <p>
             Equipamentos robustos homologados pela Anatel, com proteção contra poeira e imersão em água (IP67), resistentes a quedas e choques mecânicos. Áudio com redução ativa de ruído ambiente, garantindo que sua voz seja ouvida claramente mesmo perto de motores, maquinários pesados ou multidões.
           </p>
@@ -63,7 +79,7 @@ import FloatingCTA from '../components/FloatingCTA.astro';
             <span class="sol-pill">INFRAESTRUTURA</span>
             <span class="sol-idx">02</span>
           </div>
-          <h2>Repetidoras Digitais & Sistemas de Enlace</h2>
+          <h3>Repetidoras Digitais & Sistemas de Enlace</h3>
           <p>
             Implantação de estações repetidoras para expandir a área de cobertura em galpões com estruturas metálicas densas, edifícios com múltiplos subsolos, portos e grandes áreas abertas. Projetamos e instalamos torres, antenas direcionais e cabos de baixa atenuação.
           </p>
@@ -89,7 +105,7 @@ import FloatingCTA from '../components/FloatingCTA.astro';
             <span class="sol-pill">FROTAS</span>
             <span class="sol-idx">03</span>
           </div>
-          <h2>Rádios Móveis Veiculares & Estações Base</h2>
+          <h3>Rádios Móveis Veiculares & Estações Base</h3>
           <p>
             Transceptores veiculares instalados com padrão de chicote automotivo profissional, antenas de teto calibradas e microfones reforçados. Ideais para coordenação de frotas, caminhões basculantes, comboios de segurança e centros de operações integradas (COI).
           </p>
@@ -115,7 +131,7 @@ import FloatingCTA from '../components/FloatingCTA.astro';
             <span class="sol-pill">FLEXIBILIDADE</span>
             <span class="sol-idx">04</span>
           </div>
-          <h2>Locação & Aluguel Customizado</h2>
+          <h3>Locação & Aluguel Customizado</h3>
           <p>
             Alugue rádios comunicadores sem precisar desembolsar capital de compra. Fornecemos kits completos configurados nos canais desejados, com fones de ouvido discretos, microfones de lapela, baterias extras e bases de recarga rápida para turnos rotativos.
           </p>
@@ -138,6 +154,174 @@ import FloatingCTA from '../components/FloatingCTA.astro';
     </div>
   </section>
 
+  <!-- Section 2: Catálogo de Produtos -->
+  <section class="prod-section" id="produtos">
+    <div class="container">
+      <div class="section-block-head reveal">
+        <span class="eyebrow-label">CATÁLOGO DE PRODUTOS</span>
+        <h2 class="section-headline">
+          Equipamentos de alta performance <span class="highlight">homologados</span>.
+        </h2>
+        <p class="section-lead">
+          Rádios portáteis, móveis veiculares e estações base selecionados com rigor técnico para entregar máximo alcance, durabilidade extrema e áudio cristalino.
+        </p>
+      </div>
+
+      <div class="prod-grid">
+        <!-- Item 1 -->
+        <div class="prod-card reveal">
+          <div class="prod-visual">
+            <img src="/images/mockup-radio.jpg" alt="Rádios Portáteis HT SEGATE" loading="lazy" />
+            <span class="prod-tag">PORTÁTEIS</span>
+          </div>
+          <div class="prod-info">
+            <h3>Rádios Portáteis (HT)</h3>
+            <p>Modelos analógicos e digitais DMR com certificação IP67. Bateria de longa duração para turnos ininterruptos de trabalho.</p>
+            <ul class="prod-specs">
+              <li>Potência ajustável até 5W</li>
+              <li>Até 128 canais programáveis</li>
+              <li>Cancelamento ativo de ruído</li>
+              <li>Alerta de homem caído e botão SOS</li>
+            </ul>
+            <a href="/contato" class="btn-primary" style="width: 100%; margin-top: 1.5rem;">SOLICITAR COTAÇÃO</a>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="prod-card reveal reveal-delay-1">
+          <div class="prod-visual">
+            <img src="/images/hero-products.png" alt="Rádios Móveis e Estações Base SEGATE" loading="lazy" style="object-position: left center;" />
+            <span class="prod-tag">VEICULARES & BASE</span>
+          </div>
+          <div class="prod-info">
+            <h3>Rádios Móveis & Veiculares</h3>
+            <p>Transceptores de alta potência para instalação em viaturas, frotas de caminhões, tratores e centrais operacionais de comando.</p>
+            <ul class="prod-specs">
+              <li>Potência de 25W a 50W</li>
+              <li>Display alfanumérico iluminado</li>
+              <li>Compatível com microfone DTMF</li>
+              <li>Integração GPS para telemetria de frota</li>
+            </ul>
+            <a href="/contato" class="btn-primary" style="width: 100%; margin-top: 1.5rem;">SOLICITAR COTAÇÃO</a>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="prod-card reveal reveal-delay-2">
+          <div class="prod-visual">
+            <img src="/images/mockup-fachada.jpg" alt="Repetidoras Digitais SEGATE" loading="lazy" />
+            <span class="prod-tag">REPETIDORAS</span>
+          </div>
+          <div class="prod-info">
+            <h3>Repetidoras Digitais DMR</h3>
+            <p>Infraestrutura de ponta para cobertura em múltiplos pavimentos, subsolos, galpões e regiões acidentadas de grande extensão.</p>
+            <ul class="prod-specs">
+              <li>Ciclo de operação 100% contínuo</li>
+              <li>Dois slots de voz simultâneos</li>
+              <li>Conexão de sites via link IP</li>
+              <li>Gabinete padrão rack 19"</li>
+            </ul>
+            <a href="/contato" class="btn-primary" style="width: 100%; margin-top: 1.5rem;">SOLICITAR COTAÇÃO</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Serviços Especializados -->
+  <section class="svc-section" id="servicos">
+    <div class="container">
+      <div class="section-block-head reveal">
+        <span class="eyebrow-label">SERVIÇOS ESPECIALIZADOS</span>
+        <h2 class="section-headline">
+          Engenharia, suporte e <span class="highlight">assistência contínua</span>.
+        </h2>
+        <p class="section-lead">
+          Da assessoria regulatória junto à Anatel à manutenção corretiva de emergência: oferecemos suporte de ponta a ponta para que sua comunicação nunca pare.
+        </p>
+      </div>
+
+      <div class="svc-cards-stack">
+        <!-- Service 1 -->
+        <div class="svc-box reveal">
+          <div class="svc-icon-col">
+            <div class="svc-icon-badge">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0066FF" stroke-width="1.8">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+              </svg>
+            </div>
+            <span class="svc-index">01</span>
+          </div>
+          <div class="svc-content-col">
+            <h3>Laboratório Técnico de Manutenção & Reparo</h3>
+            <p>
+              Contamos com bancadas eletrônicas equipadas com analisadores de espectro, wattímetros e geradores de sinais RF. Diagnosticamos falhas, substituímos componentes danificados com peças 100% originais e realizamos a reprogramação de firmware para máxima durabilidade.
+            </p>
+            <div class="svc-tags">
+              <span>Calibração RF</span>
+              <span>Troca de Baterias</span>
+              <span>Conserto de Placas</span>
+              <span>Laudo Técnico</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="svc-box reveal">
+          <div class="svc-icon-col">
+            <div class="svc-icon-badge">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0066FF" stroke-width="1.8">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 11 12 14 22 4"></polyline>
+              </svg>
+            </div>
+            <span class="svc-index">02</span>
+          </div>
+          <div class="svc-content-col">
+            <h3>Homologação & Regularização Anatel</h3>
+            <p>
+              Operar rádios sem licença ou com frequências irregulares acarreta pesadas sanções legais e apreensão de equipamentos. Nossa equipe de engenharia cuida de todo o processo de outorga, licenciamento de estações fixas/móveis e obtenção de frequências exclusivas.
+            </p>
+            <div class="svc-tags">
+              <span>Emissão de ART</span>
+              <span>Outorga de Frequência</span>
+              <span>Projetos Regulatórios</span>
+              <span>Renovação de Licenças</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="svc-box reveal">
+          <div class="svc-icon-col">
+            <div class="svc-icon-badge">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0066FF" stroke-width="1.8">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <span class="svc-index">03</span>
+          </div>
+          <div class="svc-content-col">
+            <h3>Locação Inteligente de Rádios</h3>
+            <p>
+              Ideal para paradas de manutenção em indústrias, festivais, competições esportivas, colheitas agrícolas e obras da construção civil. Fornecemos os aparelhos prontos, com baterias extras, bases carregadoras múltiplas e suporte imediato em caso de extravio ou dano.
+            </p>
+            <div class="svc-tags">
+              <span>Eventos & Shows</span>
+              <span>Construção Civil</span>
+              <span>Segurança Patrimonial</span>
+              <span>Logística & Portos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <CtaBanner />
   <Footer slot="footer" />
   <FloatingCTA />
@@ -149,6 +333,7 @@ import FloatingCTA from '../components/FloatingCTA.astro';
   background: radial-gradient(circle at 60% 30%, #001A4D 0%, #00081F 60%);
   position: relative;
   overflow: hidden;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .sol-page-hero-glow {
@@ -168,9 +353,45 @@ import FloatingCTA from '../components/FloatingCTA.astro';
   max-width: 860px;
 }
 
+.sol-quick-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.quick-pill {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  color: rgba(255, 255, 255, 0.85);
+  background: rgba(0, 102, 255, 0.12);
+  border: 1px solid rgba(0, 102, 255, 0.32);
+  padding: 0.55rem 1.1rem;
+  border-radius: 100px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.quick-pill:hover {
+  background: #0066FF;
+  border-color: #0066FF;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.section-block-head {
+  max-width: 780px;
+  margin-bottom: 3rem;
+}
+
+/* Section 1: Soluções */
 .sol-page-body {
   padding: 5.5rem 0 6rem;
   background: #000B24;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  scroll-margin-top: 5rem;
 }
 
 .sol-page-cards {
@@ -220,7 +441,7 @@ import FloatingCTA from '../components/FloatingCTA.astro';
   letter-spacing: 2px;
 }
 
-.sol-item-card h2 {
+.sol-item-card h3 {
   font-size: 1.45rem;
   color: #FFFFFF;
   margin-bottom: 0.85rem;
@@ -255,6 +476,211 @@ import FloatingCTA from '../components/FloatingCTA.astro';
   line-height: 1.45;
 }
 
+/* Section 2: Produtos */
+.prod-section {
+  padding: 5.5rem 0 6rem;
+  background: #00081F;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  scroll-margin-top: 5rem;
+}
+
+.prod-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.prod-card {
+  background: #07132B;
+  border: 1px solid rgba(0, 102, 255, 0.2);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.prod-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 102, 255, 0.5);
+  box-shadow: 0 15px 40px rgba(0, 102, 255, 0.2);
+}
+
+.prod-visual {
+  position: relative;
+  aspect-ratio: 16/10;
+  background: #00081F;
+  overflow: hidden;
+}
+
+.prod-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.prod-card:hover .prod-visual img {
+  transform: scale(1.05);
+}
+
+.prod-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(0, 8, 31, 0.85);
+  border: 1px solid rgba(0, 102, 255, 0.3);
+  color: #0066FF;
+  font-family: 'Sora', sans-serif;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.prod-info {
+  padding: 1.8rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.prod-info h3 {
+  font-size: 1.15rem;
+  color: #FFFFFF;
+  margin-bottom: 0.65rem;
+}
+
+.prod-info p {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+.prod-specs {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 1rem;
+}
+
+.prod-specs li {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.75);
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.prod-specs li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #0066FF;
+  font-weight: 700;
+}
+
+/* Section 3: Serviços */
+.svc-section {
+  padding: 5.5rem 0 6rem;
+  background: #000B24;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  scroll-margin-top: 5rem;
+}
+
+.svc-cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.svc-box {
+  background: #07132B;
+  border: 1px solid rgba(0, 102, 255, 0.2);
+  border-radius: 16px;
+  padding: 2.5rem 2.8rem;
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 2rem;
+  align-items: flex-start;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.svc-box:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 102, 255, 0.5);
+  box-shadow: 0 15px 40px rgba(0, 102, 255, 0.18);
+}
+
+.svc-icon-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.svc-icon-badge {
+  width: 54px;
+  height: 54px;
+  background: rgba(0, 102, 255, 0.12);
+  border: 1px solid rgba(0, 102, 255, 0.3);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svc-index {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.25);
+  letter-spacing: 2px;
+}
+
+.svc-content-col h3 {
+  font-size: 1.35rem;
+  color: #FFFFFF;
+  margin-bottom: 0.75rem;
+}
+
+.svc-content-col p {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.svc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.svc-tags span {
+  font-family: 'Sora', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #0066FF;
+  background: rgba(0, 102, 255, 0.1);
+  border: 1px solid rgba(0, 102, 255, 0.25);
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+}
+
+@media (max-width: 1024px) {
+  .prod-grid {
+    grid-template-columns: 1fr;
+    max-width: 580px;
+    margin: 0 auto;
+  }
+}
+
 @media (max-width: 900px) {
   .sol-item-highlights {
     grid-template-columns: 1fr;
@@ -262,6 +688,19 @@ import FloatingCTA from '../components/FloatingCTA.astro';
   }
   .sol-item-card {
     padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .svc-box {
+    grid-template-columns: 1fr;
+    padding: 1.8rem 1.4rem;
+    gap: 1.25rem;
+  }
+  .svc-icon-col {
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
   }
 }
 </style>

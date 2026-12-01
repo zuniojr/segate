@@ -17,23 +17,11 @@ const { activePath = '/' } = Astro.props;
 
     <!-- Desktop Navigation Links -->
     <nav class="segat-nav-menu" aria-label="Navegação principal">
-      <a href="/" class={`nav-item ${activePath === '/' ? 'active' : ''}`}>
-        INÍCIO
-      </a>
       <a href="/sobre" class={`nav-item ${activePath === '/sobre' ? 'active' : ''}`}>
-        A SEGATE
+        SOBRE
       </a>
       <a href="/solucoes" class={`nav-item ${activePath === '/solucoes' ? 'active' : ''}`}>
         SOLUÇÕES
-      </a>
-      <a href="/produtos" class={`nav-item ${activePath === '/produtos' ? 'active' : ''}`}>
-        PRODUTOS
-      </a>
-      <a href="/servicos" class={`nav-item ${activePath === '/servicos' ? 'active' : ''}`}>
-        SERVIÇOS
-      </a>
-      <a href="/contato" class={`nav-item ${activePath === '/contato' ? 'active' : ''}`}>
-        CONTATO
       </a>
     </nav>
 
@@ -54,12 +42,8 @@ const { activePath = '/' } = Astro.props;
   <!-- Mobile Drawer -->
   <div class="segat-mobile-drawer" id="mobile-drawer">
     <div class="mobile-drawer-inner">
-      <a href="/" class={`mobile-link ${activePath === '/' ? 'active' : ''}`}>INÍCIO</a>
-      <a href="/sobre" class={`mobile-link ${activePath === '/sobre' ? 'active' : ''}`}>A SEGATE</a>
+      <a href="/sobre" class={`mobile-link ${activePath === '/sobre' ? 'active' : ''}`}>SOBRE</a>
       <a href="/solucoes" class={`mobile-link ${activePath === '/solucoes' ? 'active' : ''}`}>SOLUÇÕES</a>
-      <a href="/produtos" class={`mobile-link ${activePath === '/produtos' ? 'active' : ''}`}>PRODUTOS</a>
-      <a href="/servicos" class={`mobile-link ${activePath === '/servicos' ? 'active' : ''}`}>SERVIÇOS</a>
-      <a href="/contato" class={`mobile-link ${activePath === '/contato' ? 'active' : ''}`}>CONTATO</a>
       <a href="/contato" class="mobile-btn-cta">FALE CONOSCO</a>
     </div>
   </div>

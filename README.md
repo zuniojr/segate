@@ -15,10 +15,8 @@ Site institucional e catálogo de soluções da **SEGATE Radiocomunicação**, d
 
 - `/` — Homepage com Hero, Diferenciais, Soluções e Chamada para Ação
 - `/sobre` — Sobre a empresa, Missão, Estrutura e Valores
-- `/solucoes` — Portfólio completo de equipamentos, repetidoras e projetos
-- `/produtos` — Catálogo técnico de rádios portáteis, móveis e repetidoras
-- `/servicos` — Serviços especializados de engenharia, assistência técnica e regularização Anatel
-- `/contato` — Formulário de orçamento e informações de atendimento
+- `/solucoes` — Página unificada com Soluções Integradas, Catálogo de Produtos e Serviços Especializados
+- `/contato` — Formulário de orçamento e informações de atendimento (`contato@segateradios.com`)
 
 ## 🛠️ Comandos
 
