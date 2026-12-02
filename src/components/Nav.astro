@@ -23,6 +23,9 @@ const { activePath = '/' } = Astro.props;
       <a href="/solucoes" class={`nav-item ${activePath === '/solucoes' ? 'active' : ''}`}>
         SOLUÇÕES
       </a>
+      <a href="/solucoes#produtos" class="nav-item">
+        PRODUTOS
+      </a>
       <a href="/blog" class={`nav-item ${activePath === '/blog' ? 'active' : ''}`}>
         BLOG
       </a>
@@ -47,6 +50,7 @@ const { activePath = '/' } = Astro.props;
     <div class="mobile-drawer-inner">
       <a href="/sobre" class={`mobile-link ${activePath === '/sobre' ? 'active' : ''}`}>SOBRE</a>
       <a href="/solucoes" class={`mobile-link ${activePath === '/solucoes' ? 'active' : ''}`}>SOLUÇÕES</a>
+      <a href="/solucoes#produtos" class="mobile-link">PRODUTOS</a>
       <a href="/blog" class={`mobile-link ${activePath === '/blog' ? 'active' : ''}`}>BLOG</a>
       <a href="https://bitlybr.net/segate" target="_blank" rel="noopener noreferrer" class="mobile-btn-cta">FALE CONOSCO</a>
     </div>
