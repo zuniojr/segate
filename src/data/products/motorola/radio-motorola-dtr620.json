@@ -1,0 +1,118 @@
+{
+  "id": "motorola-dtr620",
+  "slug": "radio-motorola-dtr620",
+  "name": "Rádio Motorola DTR620",
+  "commercialName": "Rádio Motorola DTR620",
+  "model": "DTR620",
+  "brand": "Motorola",
+  "category": "portateis",
+  "subcategory": null,
+  "description": "Os rádios da série DTR620 são ferramentas poderosas que permitem comunicação eficiente entre sua equipe. Ao contrário de outras tecnologias, esse rádio é livre de licença da Anatel. Basta ligar e sair usando.\n\nA tecnologia digital do rádio portátil DTR620 permite que cada rádio tenha sua própria identificação digital. Dessa forma, você consegue se comunicar de forma mais versátil e pode contar com as seguintes opções de chamada:\n\nCHAMADA DIGITAL INDIVIDUAL (UM-A-UM)\n\nPermite chamar um usuário específico e falar com ele privadamente.\n\nCHAMADA DIGITAL PARA GRUPOS (UM-PARA-GRUPO)\n\nChamada de grupo pública: permite que todos os rádios da Série DTR que operam no mesmo canal e ID de Grupo ouçam as comunicações, assim como ocorre com outros rádios bidirecionais.\n\nChamada de grupo privativa: permite programar seus rádios para se comunicar com conjuntos de membros de grupos específicos. A funcionalidade de identificação de chamada permite visualizar o ID do grupo",
+  "shortDescription": "Os rádios da série DTR620 são ferramentas poderosas que permitem comunicação eficiente entre sua equipe. Ao contrário de outras tecnologias, esse rádio é livre de licença da Ana...",
+  "specifications": [
+    {
+      "label": "Característica",
+      "value": "1 Watt de potência"
+    },
+    {
+      "label": "Frequência",
+      "value": "Banda ISM de 900 Mhz"
+    },
+    {
+      "label": "Característica",
+      "value": "LIVRE DE LICENÇA da ANATEL"
+    },
+    {
+      "label": "Característica",
+      "value": "Alerta vibratório com Vibracall"
+    },
+    {
+      "label": "Característica",
+      "value": "Visor luminoso completo"
+    },
+    {
+      "label": "Característica",
+      "value": "Bateria Li-íon para até 19 horas de operação"
+    }
+  ],
+  "technicalFeatures": [
+    "1 Watt de potência",
+    "Banda ISM de 900 Mhz",
+    "LIVRE DE LICENÇA da ANATEL",
+    "Alerta vibratório com Vibracall",
+    "Visor luminoso completo",
+    "Bateria Li-íon para até 19 horas de operação"
+  ],
+  "frequencyRange": "Banda ISM de 900 Mhz",
+  "power": "1 Watt de potência",
+  "channels": null,
+  "operationMode": "Bateria Li-íon para até 19 horas de operação",
+  "protectionRating": null,
+  "dimensions": null,
+  "weight": null,
+  "technologies": [],
+  "relatedProducts": [
+    "radio-motorola-dtr720",
+    "radio-motorola-dem-300",
+    "radio-motorola-dem-400",
+    "radio-motorola-dem-500",
+    "radio-motorola-dep250",
+    "radio-motorola-dep450",
+    "radio-motorola-dgm5000-dgm8000",
+    "radio-motorola-dgm5500-dgm8500",
+    "radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550",
+    "radio-motorola-dgp8050ex-dgp8550ex",
+    "repetidora-motorola-dgr6175",
+    "radio-motorola-ep150",
+    "radio-motorola-ep450",
+    "radio-motorola-rav50",
+    "radio-motorola-sl500",
+    "radio-motorola-t200br",
+    "radio-motorola-talkabout-t210",
+    "radio-motorola-talkabout-t470br",
+    "radio-motorola-r2",
+    "radio-motorola-r7",
+    "radio-motorola-slr5100"
+  ],
+  "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dtr620/",
+  "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dtr620/",
+  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/DTR-620.pdf",
+  "contactButtonText": "Falar com especialista",
+  "quoteButtonText": "Solicitar orçamento",
+  "breadcrumbs": [
+    {
+      "label": "Início",
+      "href": "/"
+    },
+    {
+      "label": "Produtos",
+      "href": "/produtos/radio-motorola/"
+    },
+    {
+      "label": "Rádio Motorola DTR620",
+      "href": "/produtos/radio-motorola/radio-motorola-dtr620/"
+    }
+  ],
+  "seo": {
+    "title": "Rádio Motorola DTR620 | SEGATE Radiocomunicação",
+    "description": "Os rádios da série DTR620 são ferramentas poderosas que permitem comunicação eficiente entre sua equipe. Ao contrário de outras tecnologias, esse",
+    "keywords": [
+      "Rádio Motorola DTR620",
+      "Motorola DTR620",
+      "radiocomunicação",
+      "portateis",
+      "SEGATE"
+    ]
+  },
+  "collectedAt": "2026-12-03T00:13:54.510Z",
+  "collectionStatus": "ok",
+  "mainImage": "/images/products/motorola/radio-motorola-dtr620-1.jpg",
+  "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DTR620-1.jpg",
+  "gallery": [
+    {
+      "src": "/images/products/motorola/radio-motorola-dtr620-1.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DTR620-1.jpg",
+      "alt": "svg%3E"
+    }
+  ]
+}

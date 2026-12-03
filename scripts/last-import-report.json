@@ -1,0 +1,344 @@
+{
+  "executedAt": "2026-12-03T00:14:01.478Z",
+  "sourceCategoryUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/",
+  "totalImported": 22,
+  "byCategoryCount": {
+    "portateis": 15,
+    "moveis": 5,
+    "repetidoras": 2
+  },
+  "byCategory": {
+    "portateis": [
+      "DTR720",
+      "DEP250",
+      "DEP450",
+      "R2",
+      "R7",
+      "DGP 5050 / 5550 / 8050 / 8550",
+      "DGP8050 EX / DGP8550 EX",
+      "T210",
+      "T470BR",
+      "DTR620",
+      "EP150",
+      "EP 450",
+      "RAV50",
+      "SL500",
+      "T200BR"
+    ],
+    "moveis": [
+      "DEM 300",
+      "DEM 400",
+      "DEM 500",
+      "DGM5000/DGM800 0",
+      "DGM5500/DGM8500"
+    ],
+    "repetidoras": [
+      "SLR5100",
+      "DGR6175"
+    ]
+  },
+  "duplicatesIgnored": [
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dtr720/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dtr720/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dem-300/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dem-300/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dem-400/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dem-400/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dem-500/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dem-500/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/motorola/radio-motorola-dep250/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/motorola/radio-motorola-dep250/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dep450/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dep450/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgm5000-dgm8000/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgm5000-dgm8000/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgm5500-dgm8500/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgm5500-dgm8500/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgp8050ex-dgp8550ex/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgp8050ex-dgp8550ex/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/repetidora-motorola-dgr6175/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/repetidora-motorola-dgr6175/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dtr620/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dtr620/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-ep150/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-ep150/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-ep450/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-ep450/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-rav50/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-rav50/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-sl500/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-sl500/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-talkabout-t210/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-talkabout-t210/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-talkabout-t470br/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-talkabout-t470br/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-r2/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-r2/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-r7/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-r7/",
+      "reason": "Duplicado na listagem principal"
+    },
+    {
+      "url": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-slr5100/",
+      "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-slr5100/",
+      "reason": "Duplicado na listagem principal"
+    }
+  ],
+  "failures": [],
+  "missingFieldsReport": [
+    {
+      "slug": "radio-motorola-dtr720",
+      "name": "Rádio Motorola DTR720",
+      "missing": [
+        "power",
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-dep250",
+      "name": "Rádio Motorola DEP250",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-dep450",
+      "name": "Rádio Motorola DEP450",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-r2",
+      "name": "Rádio Motorola R2",
+      "missing": [
+        "dimensions"
+      ]
+    },
+    {
+      "slug": "radio-motorola-r7",
+      "name": "Rádio Motorola R7",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550",
+      "name": "Rádio Motorola DGP 5050 / 5550 / 8050 / 8550",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-dgp8050ex-dgp8550ex",
+      "name": "Rádio Motorola DGP8050 EX / DGP8550 EX",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-talkabout-t210",
+      "name": "Rádio Motorola T210",
+      "missing": [
+        "frequencyRange",
+        "operationMode",
+        "protectionRating",
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-talkabout-t470br",
+      "name": "Rádio Motorola T470BR",
+      "missing": [
+        "frequencyRange",
+        "operationMode",
+        "protectionRating",
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-dtr620",
+      "name": "Rádio Motorola DTR620",
+      "missing": [
+        "channels",
+        "protectionRating",
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-ep150",
+      "name": "Rádio Motorola EP150",
+      "missing": [
+        "power",
+        "operationMode",
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-ep450",
+      "name": "Rádio Motorola EP 450",
+      "missing": [
+        "operationMode",
+        "protectionRating",
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-rav50",
+      "name": "Rádio Motorola RAV50",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-sl500",
+      "name": "Rádio Motorola SL500",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-dem-300",
+      "name": "Rádio Motorola DEM 300",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-dem-400",
+      "name": "Rádio Motorola DEM 400",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-dem-500",
+      "name": "Rádio Motorola DEM 500",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-dgm5000-dgm8000",
+      "name": "Rádio Motorola DGM5000/DGM800 0",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-dgm5500-dgm8500",
+      "name": "Rádio Motorola DGM5500/DGM8500",
+      "missing": [
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-slr5100",
+      "name": "Rádio Motorola SLR5100",
+      "missing": [
+        "channels",
+        "protectionRating"
+      ]
+    },
+    {
+      "slug": "repetidora-motorola-dgr6175",
+      "name": "Rádio Motorola DGR6175",
+      "missing": [
+        "frequencyRange",
+        "power",
+        "channels",
+        "protectionRating",
+        "dimensions",
+        "weight"
+      ]
+    },
+    {
+      "slug": "radio-motorola-t200br",
+      "name": "Rádio Motorola T200BR",
+      "missing": [
+        "operationMode",
+        "protectionRating",
+        "dimensions",
+        "weight"
+      ]
+    }
+  ]
+}

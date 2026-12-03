@@ -1,0 +1,140 @@
+{
+  "id": "motorola-sl500",
+  "slug": "radio-motorola-sl500",
+  "name": "Rádio Motorola SL500",
+  "commercialName": "Rádio Motorola SL500",
+  "model": "SL500",
+  "brand": "Motorola",
+  "category": "portateis",
+  "subcategory": null,
+  "description": "O MOTOTRBO SL500 é o mais novo lançamento da Motorola. Com perfil ultra fino, ele é ideal para usuários que precisam de um equipamento discreto mas eficiente. Pode ser levado facilmente nos bolsos ou bolsas sem fazer volume. Seu desenho fino e intuitivo faz do SL500 o dispositivo ideal para utilização nos setores de hotelaria, varejo, educação e de manufatura leve.",
+  "shortDescription": "O MOTOTRBO SL500 é o mais novo lançamento da Motorola. Com perfil ultra fino, ele é ideal para usuários que precisam de um equipamento discreto mas eficiente. Pode ser levado fa...",
+  "specifications": [
+    {
+      "label": "Característica",
+      "value": "3 Watts de potência"
+    },
+    {
+      "label": "Frequência",
+      "value": "VHF 136- 174 MHz / UHF 403 – 470 MHz"
+    },
+    {
+      "label": "Canais",
+      "value": "99 canais"
+    },
+    {
+      "label": "Característica",
+      "value": "Tela Active View com matriz de LED"
+    },
+    {
+      "label": "Característica",
+      "value": "Controle de volume lateral"
+    },
+    {
+      "label": "Modo de Operação",
+      "value": "Analógico e Digital"
+    },
+    {
+      "label": "Característica",
+      "value": "Convencional, IPSC"
+    },
+    {
+      "label": "Característica",
+      "value": "Áudio Inteligente"
+    },
+    {
+      "label": "Grau de Proteção",
+      "value": "IP54"
+    }
+  ],
+  "technicalFeatures": [
+    "3 Watts de potência",
+    "VHF 136- 174 MHz / UHF 403 – 470 MHz",
+    "99 canais",
+    "Tela Active View com matriz de LED",
+    "Controle de volume lateral",
+    "Opera em modo Analógico e Digital",
+    "Convencional, IPSC",
+    "Áudio Inteligente",
+    "IP54"
+  ],
+  "frequencyRange": "VHF 136- 174 MHz / UHF 403 – 470 MHz",
+  "power": "3 Watts de potência",
+  "channels": "99 canais",
+  "operationMode": "Analógico e Digital",
+  "protectionRating": "IP54",
+  "dimensions": null,
+  "weight": null,
+  "technologies": [
+    "MOTOTRBO"
+  ],
+  "relatedProducts": [
+    "radio-motorola-dtr720",
+    "radio-motorola-dem-300",
+    "radio-motorola-dem-400",
+    "radio-motorola-dem-500",
+    "radio-motorola-dep250",
+    "radio-motorola-dep450",
+    "radio-motorola-dgm5000-dgm8000",
+    "radio-motorola-dgm5500-dgm8500",
+    "radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550",
+    "radio-motorola-dgp8050ex-dgp8550ex",
+    "repetidora-motorola-dgr6175",
+    "radio-motorola-dtr620",
+    "radio-motorola-ep150",
+    "radio-motorola-ep450",
+    "radio-motorola-rav50",
+    "radio-motorola-t200br",
+    "radio-motorola-talkabout-t210",
+    "radio-motorola-talkabout-t470br",
+    "radio-motorola-r2",
+    "radio-motorola-r7",
+    "radio-motorola-slr5100"
+  ],
+  "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-sl500/",
+  "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-sl500/",
+  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/SL500.pdf",
+  "contactButtonText": "Falar com especialista",
+  "quoteButtonText": "Solicitar orçamento",
+  "breadcrumbs": [
+    {
+      "label": "Início",
+      "href": "/"
+    },
+    {
+      "label": "Produtos",
+      "href": "/produtos/radio-motorola/"
+    },
+    {
+      "label": "Rádio Motorola SL500",
+      "href": "/produtos/radio-motorola/radio-motorola-sl500/"
+    }
+  ],
+  "seo": {
+    "title": "Rádio Motorola SL500 | SEGATE Radiocomunicação",
+    "description": "O MOTOTRBO SL500 é o mais novo lançamento da Motorola. Com perfil ultra fino, ele é ideal para usuários que precisam de um equipamento discreto mas",
+    "keywords": [
+      "Rádio Motorola SL500",
+      "Motorola SL500",
+      "radiocomunicação",
+      "portateis",
+      "SEGATE"
+    ]
+  },
+  "collectedAt": "2026-12-03T00:13:56.599Z",
+  "collectionStatus": "ok",
+  "mainImage": "/images/products/motorola/radio-motorola-sl500-1.jpg",
+  "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/SL500-1-1.jpg",
+  "gallery": [
+    {
+      "src": "/images/products/motorola/radio-motorola-sl500-1.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/SL500-1-1.jpg",
+      "alt": "svg%3E"
+    },
+    {
+      "src": "/images/products/motorola/radio-motorola-sl500-2.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/SL500-2.jpg",
+      "alt": "svg%3E"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "motorola-t200br",
+  "slug": "radio-motorola-t200br",
+  "name": "Rádio Motorola T200BR",
+  "commercialName": "Rádio Motorola T200BR",
+  "model": "T200BR",
+  "brand": "Motorola",
+  "category": "portateis",
+  "subcategory": null,
+  "description": "Os rádios da Série Talk About foram desenvolvidos para possibilitar comunicação acessível para aqueles usuários que não necessitam de privacidade avançada. Ideal para a prática de atividades ao ar livre. Eles não necessitam de licença da Anatel para operar.\n\n* Dependendo das condições e do terreno",
+  "shortDescription": "Os rádios da Série Talk About foram desenvolvidos para possibilitar comunicação acessível para aqueles usuários que não necessitam de privacidade avançada. Ideal para a prática...",
+  "specifications": [
+    {
+      "label": "Característica",
+      "value": "0,5 Watt de potência"
+    },
+    {
+      "label": "Frequência",
+      "value": "UHF 462 a 467 MHz"
+    },
+    {
+      "label": "Canais",
+      "value": "26 canais com 121 códigos de privacidade"
+    },
+    {
+      "label": "Característica",
+      "value": "Carga micro USB"
+    },
+    {
+      "label": "Característica",
+      "value": "Tela retro iluminada"
+    }
+  ],
+  "technicalFeatures": [
+    "0,5 Watt de potência",
+    "UHF 462 a 467 MHz",
+    "26 canais com 121 códigos de privacidade",
+    "Carga micro USB",
+    "Tela retro iluminada"
+  ],
+  "frequencyRange": "UHF 462 a 467 MHz",
+  "power": "0,5 Watt de potência",
+  "channels": "26 canais com 121 códigos de privacidade",
+  "operationMode": null,
+  "protectionRating": null,
+  "dimensions": null,
+  "weight": null,
+  "technologies": [],
+  "relatedProducts": [
+    "radio-motorola-dtr720",
+    "radio-motorola-dem-300",
+    "radio-motorola-dem-400",
+    "radio-motorola-dem-500",
+    "radio-motorola-dep250",
+    "radio-motorola-dep450",
+    "radio-motorola-dgm5000-dgm8000",
+    "radio-motorola-dgm5500-dgm8500",
+    "radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550",
+    "radio-motorola-dgp8050ex-dgp8550ex",
+    "repetidora-motorola-dgr6175",
+    "radio-motorola-dtr620",
+    "radio-motorola-ep150",
+    "radio-motorola-ep450",
+    "radio-motorola-rav50",
+    "radio-motorola-sl500",
+    "radio-motorola-talkabout-t210",
+    "radio-motorola-talkabout-t470br",
+    "radio-motorola-r2",
+    "radio-motorola-r7",
+    "radio-motorola-slr5100"
+  ],
+  "sourceUrl": "https://www.stocktotal.com.br/produtos/motorola/radfio-motorola-t200br/",
+  "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-t200br/",
+  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/T200.pdf",
+  "contactButtonText": "Falar com especialista",
+  "quoteButtonText": "Solicitar orçamento",
+  "breadcrumbs": [
+    {
+      "label": "Início",
+      "href": "/"
+    },
+    {
+      "label": "Produtos",
+      "href": "/produtos/radio-motorola/"
+    },
+    {
+      "label": "Rádio Motorola T200BR",
+      "href": "/produtos/radio-motorola/radio-motorola-t200br/"
+    }
+  ],
+  "seo": {
+    "title": "Rádio Motorola T200BR | SEGATE Radiocomunicação",
+    "description": "Os rádios da Série Talk About foram desenvolvidos para possibilitar comunicação acessível para aqueles usuários que não necessitam de privacidade avançada.",
+    "keywords": [
+      "Rádio Motorola T200BR",
+      "Motorola T200BR",
+      "radiocomunicação",
+      "repetidoras",
+      "SEGATE"
+    ]
+  },
+  "collectedAt": "2026-12-03T00:14:01.443Z",
+  "collectionStatus": "ok",
+  "mainImage": "/images/products/motorola/radio-motorola-t200br-1.jpg",
+  "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/01-1.jpg",
+  "gallery": [
+    {
+      "src": "/images/products/motorola/radio-motorola-t200br-1.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/01-1.jpg",
+      "alt": "svg%3E"
+    },
+    {
+      "src": "/images/products/motorola/radio-motorola-t200br-2.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/04.jpg",
+      "alt": "svg%3E"
+    },
+    {
+      "src": "/images/products/motorola/radio-motorola-t200br-3.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/02.jpg",
+      "alt": "svg%3E"
+    },
+    {
+      "src": "/images/products/motorola/radio-motorola-t200br-4.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/03.jpg",
+      "alt": "svg%3E"
+    }
+  ]
+}

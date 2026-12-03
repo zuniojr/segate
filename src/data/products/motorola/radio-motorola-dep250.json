@@ -1,0 +1,125 @@
+{
+  "id": "motorola-dep250",
+  "slug": "radio-motorola-dep250",
+  "name": "Rádio Motorola DEP250",
+  "commercialName": "Rádio Motorola DEP250",
+  "model": "DEP250",
+  "brand": "Motorola",
+  "category": "portateis",
+  "subcategory": null,
+  "description": "Em ambientes de trabalho exigentes ou com longas jornadas, os rádios digitais oferecem desempenho superior aos analógicos, proporcionando uma comunicação de voz clara e eficiente.\n\nEsse é o caso do MOTOTRBO DEP 250, que foi projetado para ser intuitivo e de fácil integração com sistemas analógicos existentes.\n\nSe a sua empresa está pensando em adotar um sistema digital, esses rádios digitais são compatíveis com ambos os modos, analógico e digital.\n\nVocê também pode continuar usando seus acessórios de áudio atuais, otimizando seu investimento anterior.",
+  "shortDescription": "Em ambientes de trabalho exigentes ou com longas jornadas, os rádios digitais oferecem desempenho superior aos analógicos, proporcionando uma comunicação de voz clara e eficiente.",
+  "specifications": [
+    {
+      "label": "Característica",
+      "value": "5 Watts de potência em VHF / 4 Watts em UHF"
+    },
+    {
+      "label": "Frequência",
+      "value": "VHF 136- 174 MHz / UHF 403 – 480 MHz"
+    },
+    {
+      "label": "Canais",
+      "value": "16 canais"
+    },
+    {
+      "label": "Modo de Operação",
+      "value": "Analógico e Digital"
+    },
+    {
+      "label": "Característica",
+      "value": "Modo Convencional"
+    },
+    {
+      "label": "Característica",
+      "value": "Áudio Inteligente"
+    },
+    {
+      "label": "Grau de Proteção",
+      "value": "IP54"
+    }
+  ],
+  "technicalFeatures": [
+    "5 Watts de potência em VHF / 4 Watts em UHF",
+    "VHF 136- 174 MHz / UHF 403 – 480 MHz",
+    "16 canais",
+    "Opera em modo Analógico e Digital",
+    "Modo Convencional",
+    "Áudio Inteligente",
+    "IP54"
+  ],
+  "frequencyRange": "VHF 136- 174 MHz / UHF 403 – 480 MHz",
+  "power": "5 Watts de potência em VHF / 4 Watts em UHF",
+  "channels": "16 canais",
+  "operationMode": "Analógico e Digital",
+  "protectionRating": "IP54",
+  "dimensions": null,
+  "weight": null,
+  "technologies": [
+    "MOTOTRBO"
+  ],
+  "relatedProducts": [
+    "radio-motorola-dtr720",
+    "radio-motorola-dem-300",
+    "radio-motorola-dem-400",
+    "radio-motorola-dem-500",
+    "radio-motorola-dep450",
+    "radio-motorola-dgm5000-dgm8000",
+    "radio-motorola-dgm5500-dgm8500",
+    "radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550",
+    "radio-motorola-dgp8050ex-dgp8550ex",
+    "repetidora-motorola-dgr6175",
+    "radio-motorola-dtr620",
+    "radio-motorola-ep150",
+    "radio-motorola-ep450",
+    "radio-motorola-rav50",
+    "radio-motorola-sl500",
+    "radio-motorola-t200br",
+    "radio-motorola-talkabout-t210",
+    "radio-motorola-talkabout-t470br",
+    "radio-motorola-r2",
+    "radio-motorola-r7",
+    "radio-motorola-slr5100"
+  ],
+  "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dep250/",
+  "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dep250/",
+  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/dep250.pdf",
+  "contactButtonText": "Falar com especialista",
+  "quoteButtonText": "Solicitar orçamento",
+  "breadcrumbs": [
+    {
+      "label": "Início",
+      "href": "/"
+    },
+    {
+      "label": "Produtos",
+      "href": "/produtos/radio-motorola/"
+    },
+    {
+      "label": "Rádio Motorola DEP250",
+      "href": "/produtos/radio-motorola/radio-motorola-dep250/"
+    }
+  ],
+  "seo": {
+    "title": "Rádio Motorola DEP250 | SEGATE Radiocomunicação",
+    "description": "Em ambientes de trabalho exigentes ou com longas jornadas, os rádios digitais oferecem desempenho superior aos analógicos, proporcionando uma comunicação de",
+    "keywords": [
+      "Rádio Motorola DEP250",
+      "Motorola DEP250",
+      "radiocomunicação",
+      "portateis",
+      "SEGATE"
+    ]
+  },
+  "collectedAt": "2026-12-03T00:13:50.272Z",
+  "collectionStatus": "ok",
+  "mainImage": "/images/products/motorola/radio-motorola-dep250-1.jpg",
+  "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DEP250.jpg",
+  "gallery": [
+    {
+      "src": "/images/products/motorola/radio-motorola-dep250-1.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DEP250.jpg",
+      "alt": "svg%3E"
+    }
+  ]
+}

@@ -5,18 +5,23 @@ interface Props {
   title: string;
   description: string;
   activePath?: string;
+  ogImage?: string;
 }
 
 const {
   title = "SEGATE Radiocomunicação | Conectando, Protegendo e Aproximando",
   description = "Soluções completas em radiocomunicação para empresas que não podem parar. Equipamentos, repetidoras, locação, manutenção e suporte especializado.",
   activePath = "/",
+  ogImage = "https://www.segateradios.com/images/hero-radio-tower.jpg",
 } = Astro.props;
 
 const canonicalURL = new URL(
   Astro.url.pathname,
   Astro.site || "https://www.segateradios.com",
 );
+const resolvedOgImage = ogImage.startsWith("http")
+  ? ogImage
+  : new URL(ogImage, Astro.site || "https://www.segateradios.com").href;
 ---
 
 <!doctype html>
@@ -48,8 +53,10 @@ const canonicalURL = new URL(
     <meta property="og:site_name" content="SEGATE Radiocomunicação" />
     <meta
       property="og:image"
-      content="https://www.segateradios.com/images/hero-radio-tower.jpg"
+      content={resolvedOgImage}
     />
+
+    <slot name="head" />
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">

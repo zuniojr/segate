@@ -9,7 +9,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "import:motorola": "node scripts/import-motorola.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",

@@ -1,0 +1,165 @@
+{
+  "id": "motorola-ep150",
+  "slug": "radio-motorola-ep150",
+  "name": "Rádio Motorola EP150",
+  "commercialName": "Rádio Motorola EP150",
+  "model": "EP150",
+  "brand": "Motorola",
+  "category": "portateis",
+  "subcategory": null,
+  "description": "O rádio comercial bidirecional EP150 da Motorola dispõe de uma interface de usuário que simplifica e facilita o uso do rádio com pouco ou nenhum treinamento.",
+  "shortDescription": "O rádio comercial bidirecional EP150 da Motorola dispõe de uma interface de usuário que simplifica e facilita o uso do rádio com pouco ou nenhum treinamento.",
+  "specifications": [
+    {
+      "label": "Canais",
+      "value": "8 Canais 2 – W"
+    },
+    {
+      "label": "Característica",
+      "value": "Rádios itinerante"
+    },
+    {
+      "label": "Característica",
+      "value": "(Frequência VHF ou UHF)"
+    },
+    {
+      "label": "Característica",
+      "value": "Bateria de Li-íon"
+    },
+    {
+      "label": "Característica",
+      "value": "Vox interno"
+    },
+    {
+      "label": "Característica",
+      "value": "Interface em LED tricolor"
+    },
+    {
+      "label": "Característica",
+      "value": "Programação por Software"
+    },
+    {
+      "label": "Característica",
+      "value": "Utiliza carregador de mesa"
+    },
+    {
+      "label": "Característica",
+      "value": "Normas MIL STD 810 C, D, E, F e IP54/55"
+    },
+    {
+      "label": "Característica",
+      "value": "Autovarredura"
+    },
+    {
+      "label": "Característica",
+      "value": "Controle ganho do microfone auxiliar"
+    },
+    {
+      "label": "Característica",
+      "value": "Temporizador de transmissão"
+    },
+    {
+      "label": "Característica",
+      "value": "Compatível com frequência e acessórios da linha XTN"
+    },
+    {
+      "label": "Característica",
+      "value": "Produto fora de linha"
+    }
+  ],
+  "technicalFeatures": [
+    "8 Canais 2 – W",
+    "Rádios itinerante",
+    "(Frequência VHF ou UHF)",
+    "Bateria de Li-íon",
+    "Vox interno",
+    "Interface em LED tricolor",
+    "Programação por Software",
+    "Utiliza carregador de mesa",
+    "Normas MIL STD 810 C, D, E, F e IP54/55",
+    "Autovarredura",
+    "Controle ganho do microfone auxiliar",
+    "Temporizador de transmissão",
+    "Compatível com frequência e acessórios da linha XTN",
+    "Produto fora de linha"
+  ],
+  "frequencyRange": "(Frequência VHF ou UHF)",
+  "power": null,
+  "channels": "8 Canais 2 – W",
+  "operationMode": null,
+  "protectionRating": "IP54",
+  "dimensions": null,
+  "weight": null,
+  "technologies": [
+    "VOX"
+  ],
+  "relatedProducts": [
+    "radio-motorola-dtr720",
+    "radio-motorola-dem-300",
+    "radio-motorola-dem-400",
+    "radio-motorola-dem-500",
+    "radio-motorola-dep250",
+    "radio-motorola-dep450",
+    "radio-motorola-dgm5000-dgm8000",
+    "radio-motorola-dgm5500-dgm8500",
+    "radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550",
+    "radio-motorola-dgp8050ex-dgp8550ex",
+    "repetidora-motorola-dgr6175",
+    "radio-motorola-dtr620",
+    "radio-motorola-ep450",
+    "radio-motorola-rav50",
+    "radio-motorola-sl500",
+    "radio-motorola-t200br",
+    "radio-motorola-talkabout-t210",
+    "radio-motorola-talkabout-t470br",
+    "radio-motorola-r2",
+    "radio-motorola-r7",
+    "radio-motorola-slr5100"
+  ],
+  "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-ep150/",
+  "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-ep150/",
+  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/ep150.pdf",
+  "contactButtonText": "Falar com especialista",
+  "quoteButtonText": "Solicitar orçamento",
+  "breadcrumbs": [
+    {
+      "label": "Início",
+      "href": "/"
+    },
+    {
+      "label": "Produtos",
+      "href": "/produtos/radio-motorola/"
+    },
+    {
+      "label": "Rádio Motorola EP150",
+      "href": "/produtos/radio-motorola/radio-motorola-ep150/"
+    }
+  ],
+  "seo": {
+    "title": "Rádio Motorola EP150 | SEGATE Radiocomunicação",
+    "description": "O rádio comercial bidirecional EP150 da Motorola dispõe de uma interface de usuário que simplifica e facilita o uso do rádio com pouco ou nenhum",
+    "keywords": [
+      "Rádio Motorola EP150",
+      "Motorola EP150",
+      "radiocomunicação",
+      "portateis",
+      "SEGATE"
+    ]
+  },
+  "collectedAt": "2026-12-03T00:13:55.030Z",
+  "collectionStatus": "ok",
+  "mainImage": "/images/products/motorola/radio-motorola-ep150-1.jpg",
+  "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/EP150-1.jpg",
+  "gallery": [
+    {
+      "src": "/images/products/motorola/radio-motorola-ep150-1.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/EP150-1.jpg",
+      "alt": "svg%3E"
+    },
+    {
+      "src": "/images/products/motorola/radio-motorola-ep150-2.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/EP150-2.jpg",
+      "alt": "svg%3E"
+    }
+  ]
+}

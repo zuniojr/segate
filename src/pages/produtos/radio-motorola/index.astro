@@ -1,0 +1,398 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Nav from '../../../components/Nav.astro';
+import Footer from '../../../components/Footer.astro';
+import CtaBanner from '../../../components/CtaBanner.astro';
+import FloatingCTA from '../../../components/FloatingCTA.astro';
+import ProductCard from '../../../components/ProductCard.astro';
+import { CATEGORY_LABELS, getMotorolaProducts, type MotorolaCategory } from '../../../utils/motorolaCatalog';
+
+const products = getMotorolaProducts();
+const counts: Record<MotorolaCategory, number> = {
+  portateis: products.filter((p) => p.category === 'portateis').length,
+  moveis: products.filter((p) => p.category === 'moveis').length,
+  repetidoras: products.filter((p) => p.category === 'repetidoras').length,
+};
+
+const itemListSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Rádios Comunicadores Motorola — SEGATE Radiocomunicação',
+  numberOfItems: products.length,
+  itemListElement: products.map((product, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: product.name,
+    url: `https://www.segateradios.com/produtos/radio-motorola/${product.slug}/`,
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://www.segateradios.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Rádios Motorola', item: 'https://www.segateradios.com/produtos/radio-motorola/' },
+  ],
+};
+---
+
+<Layout
+  title="Rádios Motorola | Portáteis, Móveis e Repetidoras | SEGATE"
+  description={`Catálogo completo de rádios comunicadores Motorola (${products.length} modelos): portáteis, móveis veiculares e repetidoras digitais com especificações e catálogos PDF.`}
+  activePath="/produtos/radio-motorola/"
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  </Fragment>
+
+  <Nav slot="nav" activePath="/produtos" />
+
+  <!-- Hero -->
+  <section class="cat-hero">
+    <div class="cat-hero-glow" aria-hidden="true"></div>
+    <div class="container cat-hero-content">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Início</a>
+        <span aria-hidden="true">/</span>
+        <a href="/solucoes#produtos">Produtos</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Rádios Motorola</span>
+      </nav>
+
+      <span class="eyebrow-label">CATÁLOGO OFICIAL MOTOROLA</span>
+      <h1 class="section-headline">
+        Rádios Profissionais <span class="highlight">Motorola</span>.
+      </h1>
+      <p class="section-lead">
+        Explore {products.length} modelos entre portáteis, transceptores móveis veiculares e repetidoras digitais com especificações técnicas completas e catálogos para download.
+      </p>
+
+      <div class="cat-summary-pills">
+        <span class="summary-chip">{counts.portateis} {CATEGORY_LABELS.portateis}</span>
+        <span class="summary-chip">{counts.moveis} {CATEGORY_LABELS.moveis}</span>
+        <span class="summary-chip">{counts.repetidoras} {CATEGORY_LABELS.repetidoras}</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Grid Section -->
+  <section class="cat-body-section">
+    <div class="container">
+      <!-- Filter + Search Bar -->
+      <div class="cat-controls" role="region" aria-label="Filtros do catálogo">
+        <div class="cat-filter-tabs" role="tablist" aria-label="Filtrar por categoria">
+          <button type="button" class="filter-tab active" data-filter="all" aria-pressed="true">
+            Todos ({products.length})
+          </button>
+          <button type="button" class="filter-tab" data-filter="portateis" aria-pressed="false">
+            Portáteis ({counts.portateis})
+          </button>
+          <button type="button" class="filter-tab" data-filter="moveis" aria-pressed="false">
+            Móveis ({counts.moveis})
+          </button>
+          <button type="button" class="filter-tab" data-filter="repetidoras" aria-pressed="false">
+            Repetidoras ({counts.repetidoras})
+          </button>
+        </div>
+
+        <div class="cat-search-box">
+          <label for="catalog-search" class="sr-only">Buscar rádio por nome ou modelo</label>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+          <input
+            type="search"
+            id="catalog-search"
+            placeholder="Buscar por nome ou modelo (ex: DTR720, R7, DEM400)..."
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <p class="cat-results-count" id="catalog-count" aria-live="polite">
+        Exibindo {products.length} de {products.length} produtos
+      </p>
+
+      <div class="cat-products-grid" id="catalog-grid">
+        {products.map((product) => (
+          <ProductCard product={product} theme="light" />
+        ))}
+      </div>
+
+      <div class="cat-empty-state" id="catalog-empty" hidden>
+        <h3>Nenhum produto encontrado</h3>
+        <p>Tente buscar por outro modelo ou selecione a categoria "Todos".</p>
+      </div>
+    </div>
+  </section>
+
+  <CtaBanner />
+  <Footer slot="footer" />
+  <FloatingCTA />
+</Layout>
+
+<script>
+  const tabs = document.querySelectorAll<HTMLButtonElement>('.filter-tab');
+  const searchInput = document.getElementById('catalog-search') as HTMLInputElement | null;
+  const cards = document.querySelectorAll<HTMLElement>('#catalog-grid .motorola-card');
+  const countEl = document.getElementById('catalog-count');
+  const emptyEl = document.getElementById('catalog-empty');
+
+  let currentFilter = 'all';
+
+  function applyFilters() {
+    const query = (searchInput?.value || '').trim().toLowerCase();
+    let visible = 0;
+
+    cards.forEach((card) => {
+      const cat = card.dataset.category || '';
+      const text = card.dataset.search || '';
+      const matchesCat = currentFilter === 'all' || cat === currentFilter;
+      const matchesQuery = !query || text.includes(query);
+      const show = matchesCat && matchesQuery;
+
+      card.style.display = show ? 'flex' : 'none';
+      if (show) visible++;
+    });
+
+    if (countEl) {
+      countEl.textContent = `Exibindo ${visible} de ${cards.length} produtos`;
+    }
+    if (emptyEl) {
+      emptyEl.hidden = visible > 0;
+    }
+  }
+
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      currentFilter = tab.dataset.filter || 'all';
+      tabs.forEach((t) => {
+        const isActive = t === tab;
+        t.classList.toggle('active', isActive);
+        t.setAttribute('aria-pressed', isActive.toString());
+      });
+      applyFilters();
+    });
+  });
+
+  searchInput?.addEventListener('input', applyFilters);
+</script>
+
+<style>
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .cat-hero {
+    padding: 8.5rem 0 4.5rem;
+    background: radial-gradient(circle at 65% 30%, #001a4d 0%, #00081f 62%);
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .cat-hero-glow {
+    position: absolute;
+    top: 10%;
+    right: 12%;
+    width: 460px;
+    height: 460px;
+    background: radial-gradient(circle, rgba(0, 102, 255, 0.22) 0%, transparent 70%);
+    filter: blur(65px);
+    pointer-events: none;
+  }
+
+  .cat-hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 860px;
+  }
+
+  .breadcrumbs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-family: 'Sora', sans-serif;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.65);
+    margin-bottom: 1.5rem;
+  }
+
+  .breadcrumbs a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+  }
+
+  .breadcrumbs a:hover,
+  .breadcrumbs a:focus-visible {
+    color: #479bff;
+    text-decoration: underline;
+  }
+
+  .cat-summary-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.8rem;
+  }
+
+  .summary-chip {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: rgba(0, 102, 255, 0.16);
+    border: 1px solid rgba(0, 102, 255, 0.35);
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+  }
+
+  .cat-body-section {
+    padding: 4.5rem 0 6rem;
+    background: #ffffff;
+    color: #0b1d3a;
+  }
+
+  .cat-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(11, 29, 58, 0.1);
+  }
+
+  .cat-filter-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  .filter-tab {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #0b1d3a;
+    background: #f1f5f9;
+    border: 1px solid rgba(11, 29, 58, 0.12);
+    padding: 0.6rem 1.15rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .filter-tab:hover {
+    border-color: #0066ff;
+    color: #0066ff;
+  }
+
+  .filter-tab:focus-visible {
+    outline: 2px solid #0066ff;
+    outline-offset: 2px;
+  }
+
+  .filter-tab.active {
+    background: #0066ff;
+    border-color: #0066ff;
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(0, 102, 255, 0.28);
+  }
+
+  .cat-search-box {
+    position: relative;
+    flex: 1;
+    min-width: 260px;
+    max-width: 380px;
+  }
+
+  .cat-search-box svg {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #64748b;
+    pointer-events: none;
+  }
+
+  .cat-search-box input {
+    width: 100%;
+    font-family: 'Sora', sans-serif;
+    font-size: 0.84rem;
+    color: #0b1d3a;
+    background: #f8fafc;
+    border: 1px solid rgba(11, 29, 58, 0.16);
+    border-radius: 10px;
+    padding: 0.7rem 1rem 0.7rem 2.6rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .cat-search-box input:focus {
+    outline: none;
+    border-color: #0066ff;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.15);
+  }
+
+  .cat-results-count {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #64748b;
+    margin-bottom: 1.75rem;
+  }
+
+  .cat-products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+  }
+
+  .cat-empty-state {
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background: #f8fafc;
+    border: 1px solid rgba(11, 29, 58, 0.1);
+    border-radius: 16px;
+    margin-top: 1.5rem;
+  }
+
+  .cat-empty-state h3 {
+    color: #0b1d3a;
+    margin-bottom: 0.5rem;
+  }
+
+  .cat-empty-state p {
+    color: #475569;
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 1040px) {
+    .cat-products-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 680px) {
+    .cat-products-grid {
+      grid-template-columns: 1fr;
+    }
+    .cat-search-box {
+      max-width: 100%;
+      width: 100%;
+    }
+  }
+</style>

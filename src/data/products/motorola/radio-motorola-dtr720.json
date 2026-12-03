@@ -1,0 +1,108 @@
+{
+  "id": "motorola-dtr720",
+  "slug": "radio-motorola-dtr720",
+  "name": "Rádio Motorola DTR720",
+  "commercialName": "Rádio Motorola DTR720",
+  "model": "DTR720",
+  "brand": "Motorola",
+  "category": "portateis",
+  "subcategory": null,
+  "description": "O DTR720 permite estabelecer comunicações privadas sem interferências para ajudar a sua equipe a manter o foco enquanto garantem a privacidade de suas comunicações.\n\nCom um design fino e resistente, o rádio digital bidirecional DTR720 possui classificação IP54 e funciona em 900 MHz.\n\nVisor colorido com gráfico completo e menu de navegação intuitivo que ajuda a localizar rapidamente todas as funções do rádio.\n\nO DTR720 proporciona um excelente nível de cobertura, bateria de longa duração e qualidade de áudio digital.",
+  "shortDescription": "O DTR720 permite estabelecer comunicações privadas sem interferências para ajudar a sua equipe a manter o foco enquanto garantem a privacidade de suas comunicações.",
+  "specifications": [
+    {
+      "label": "Frequência",
+      "value": "902-907 | 915-928 | 916-928 | 920.5 – 928 MHz"
+    },
+    {
+      "label": "Canais",
+      "value": "50 canais"
+    },
+    {
+      "label": "Modo de Operação",
+      "value": "Digital"
+    },
+    {
+      "label": "Grau de Proteção",
+      "value": "IP54"
+    }
+  ],
+  "technicalFeatures": [
+    "Frequência: 902-907 | 915-928 | 916-928 | 920.5 – 928 MHz",
+    "50 canais",
+    "Opera em modo Digital",
+    "IP54"
+  ],
+  "frequencyRange": "902-907 | 915-928 | 916-928 | 920.5 – 928 MHz",
+  "power": null,
+  "channels": "50 canais",
+  "operationMode": "Digital",
+  "protectionRating": "IP54",
+  "dimensions": null,
+  "weight": null,
+  "technologies": [],
+  "relatedProducts": [
+    "radio-motorola-dem-300",
+    "radio-motorola-dem-400",
+    "radio-motorola-dem-500",
+    "radio-motorola-dep250",
+    "radio-motorola-dep450",
+    "radio-motorola-dgm5000-dgm8000",
+    "radio-motorola-dgm5500-dgm8500",
+    "radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550",
+    "radio-motorola-dgp8050ex-dgp8550ex",
+    "repetidora-motorola-dgr6175",
+    "radio-motorola-dtr620",
+    "radio-motorola-ep150",
+    "radio-motorola-ep450",
+    "radio-motorola-rav50",
+    "radio-motorola-sl500",
+    "radio-motorola-t200br",
+    "radio-motorola-talkabout-t210",
+    "radio-motorola-talkabout-t470br",
+    "radio-motorola-r2",
+    "radio-motorola-r7",
+    "radio-motorola-slr5100"
+  ],
+  "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dtr720/",
+  "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dtr720/",
+  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/DTR720.pdf",
+  "contactButtonText": "Falar com especialista",
+  "quoteButtonText": "Solicitar orçamento",
+  "breadcrumbs": [
+    {
+      "label": "Início",
+      "href": "/"
+    },
+    {
+      "label": "Produtos",
+      "href": "/produtos/radio-motorola/"
+    },
+    {
+      "label": "Rádio Motorola DTR720",
+      "href": "/produtos/radio-motorola/radio-motorola-dtr720/"
+    }
+  ],
+  "seo": {
+    "title": "Rádio Motorola DTR720 | SEGATE Radiocomunicação",
+    "description": "O DTR720 permite estabelecer comunicações privadas sem interferências para ajudar a sua equipe a manter o foco enquanto garantem a privacidade de suas",
+    "keywords": [
+      "Rádio Motorola DTR720",
+      "Motorola DTR720",
+      "radiocomunicação",
+      "portateis",
+      "SEGATE"
+    ]
+  },
+  "collectedAt": "2026-12-03T00:13:49.724Z",
+  "collectionStatus": "ok",
+  "mainImage": "/images/products/motorola/radio-motorola-dtr720-1.jpg",
+  "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DTR720.jpg",
+  "gallery": [
+    {
+      "src": "/images/products/motorola/radio-motorola-dtr720-1.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DTR720.jpg",
+      "alt": "svg%3E"
+    }
+  ]
+}

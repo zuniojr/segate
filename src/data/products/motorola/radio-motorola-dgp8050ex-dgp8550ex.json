@@ -1,0 +1,173 @@
+{
+  "id": "motorola-dgp8050ex-dgp8550ex",
+  "slug": "radio-motorola-dgp8050ex-dgp8550ex",
+  "name": "Rádio Motorola DGP8050 EX / DGP8550 EX",
+  "commercialName": "Rádio Motorola DGP8050 EX / DGP8550 EX",
+  "model": "DGP8050 EX / DGP8550 EX",
+  "brand": "Motorola",
+  "category": "portateis",
+  "subcategory": null,
+  "description": "Soluções ATEX MOTOTRBO: A escolha profissional para áreas perigosas, Gás explosivo, pó combustível ou vapores químicos provenientes de uma plataforma petrolífera. Essas são ameaças que funcionários operando em áreas classificadas precisam enfrentar todos os dias.\n\nA segurança e a confiabilidade da comunicação é crítica nestes tipos de ambientes perigosos. É precisamente neste ponto que a potência e o rendimento dos rádios digitais MOTOTRBO marcam a diferença.\n\nA Série DGP8000 EX MOTOTRBO combina o melhor da funcionalidade de rádio bidirecional com o mais recente em tecnologia digital. Integra voz e dados, oferece funções melhoradas fáceis de usar e aumenta a capacidade para conectar todas suas equipes de maneira eficiente. Com uma qualidade de voz excepcional, bateria de longa duração e certificação de segurança ATEX/INMETRO, a Série DGP8000EX mantém seus trabalhadores conectados de maneira segura e produtiva onde quer que estejam.",
+  "shortDescription": "Soluções ATEX MOTOTRBO: A escolha profissional para áreas perigosas, Gás explosivo, pó combustível ou vapores químicos provenientes de uma plataforma petrolífera. Essas são amea...",
+  "specifications": [
+    {
+      "label": "Característica",
+      "value": "1 Watt de potência"
+    },
+    {
+      "label": "Frequência",
+      "value": "VHF 136- 174 MHz / UHF 403 – 470 MHz"
+    },
+    {
+      "label": "Canais",
+      "value": "32 canais (DGP8050 EX) / 1000 canais (DGP8550 EX)"
+    },
+    {
+      "label": "Característica",
+      "value": "Tela alfanumérica e teclado completo (Somente na versão DGP8550 EX)"
+    },
+    {
+      "label": "Característica",
+      "value": "Certificação ATEX / Inmetro"
+    },
+    {
+      "label": "Modo de Operação",
+      "value": "Analógico e Digital"
+    },
+    {
+      "label": "Característica",
+      "value": "Convencional, IPSC, Capacity Plus*, Linked Capacity Plus*, Capacity Max* e Connect Plus (*Licença Premium)"
+    },
+    {
+      "label": "Característica",
+      "value": "Botão de Emergência"
+    },
+    {
+      "label": "Característica",
+      "value": "Telemetria"
+    },
+    {
+      "label": "Característica",
+      "value": "Áudio Inteligente"
+    },
+    {
+      "label": "Característica",
+      "value": "OTAP"
+    },
+    {
+      "label": "Característica",
+      "value": "Man Down"
+    },
+    {
+      "label": "Característica",
+      "value": "GPS Integrado"
+    },
+    {
+      "label": "Grau de Proteção",
+      "value": "IP67"
+    }
+  ],
+  "technicalFeatures": [
+    "1 Watt de potência",
+    "VHF 136- 174 MHz / UHF 403 – 470 MHz",
+    "32 canais (DGP8050 EX) / 1000 canais (DGP8550 EX)",
+    "Tela alfanumérica e teclado completo (Somente na versão DGP8550 EX)",
+    "Certificação ATEX / Inmetro",
+    "Opera em modo Analógico e Digital",
+    "Convencional, IPSC, Capacity Plus*, Linked Capacity Plus*, Capacity Max* e Connect Plus (*Licença Premium)",
+    "Botão de Emergência",
+    "Telemetria",
+    "Áudio Inteligente",
+    "OTAP",
+    "Man Down",
+    "GPS Integrado",
+    "IP67"
+  ],
+  "frequencyRange": "VHF 136- 174 MHz / UHF 403 – 470 MHz",
+  "power": "1 Watt de potência",
+  "channels": "32 canais (DGP8050 EX) / 1000 canais (DGP8550 EX)",
+  "operationMode": "Analógico e Digital",
+  "protectionRating": "IP67",
+  "dimensions": null,
+  "weight": null,
+  "technologies": [
+    "MOTOTRBO",
+    "GPS / GNSS",
+    "Intrinsecamente Seguro",
+    "Capacity Plus"
+  ],
+  "relatedProducts": [
+    "radio-motorola-dtr720",
+    "radio-motorola-dem-300",
+    "radio-motorola-dem-400",
+    "radio-motorola-dem-500",
+    "radio-motorola-dep250",
+    "radio-motorola-dep450",
+    "radio-motorola-dgm5000-dgm8000",
+    "radio-motorola-dgm5500-dgm8500",
+    "radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550",
+    "repetidora-motorola-dgr6175",
+    "radio-motorola-dtr620",
+    "radio-motorola-ep150",
+    "radio-motorola-ep450",
+    "radio-motorola-rav50",
+    "radio-motorola-sl500",
+    "radio-motorola-t200br",
+    "radio-motorola-talkabout-t210",
+    "radio-motorola-talkabout-t470br",
+    "radio-motorola-r2",
+    "radio-motorola-r7",
+    "radio-motorola-slr5100"
+  ],
+  "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgp8050ex-dgp8550ex/",
+  "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgp8050ex-dgp8550ex/",
+  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/DGP8050EX-DGP-8550EX.pdf",
+  "contactButtonText": "Falar com especialista",
+  "quoteButtonText": "Solicitar orçamento",
+  "breadcrumbs": [
+    {
+      "label": "Início",
+      "href": "/"
+    },
+    {
+      "label": "Produtos",
+      "href": "/produtos/radio-motorola/"
+    },
+    {
+      "label": "Rádio Motorola DGP8050 EX / DGP8550 EX",
+      "href": "/produtos/radio-motorola/radio-motorola-dgp8050ex-dgp8550ex/"
+    }
+  ],
+  "seo": {
+    "title": "Rádio Motorola DGP8050 EX / DGP8550 EX | SEGATE Radiocomunicação",
+    "description": "Soluções ATEX MOTOTRBO: A escolha profissional para áreas perigosas, Gás explosivo, pó combustível ou vapores químicos provenientes de uma plataforma",
+    "keywords": [
+      "Rádio Motorola DGP8050 EX / DGP8550 EX",
+      "Motorola DGP8050 EX / DGP8550 EX",
+      "radiocomunicação",
+      "portateis",
+      "SEGATE"
+    ]
+  },
+  "collectedAt": "2026-12-03T00:13:52.948Z",
+  "collectionStatus": "ok",
+  "mainImage": "/images/products/motorola/radio-motorola-dgp8050ex-dgp8550ex-1.jpg",
+  "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGP8050-EX-DGP8550-EX_1.jpg",
+  "gallery": [
+    {
+      "src": "/images/products/motorola/radio-motorola-dgp8050ex-dgp8550ex-1.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGP8050-EX-DGP8550-EX_1.jpg",
+      "alt": "svg%3E"
+    },
+    {
+      "src": "/images/products/motorola/radio-motorola-dgp8050ex-dgp8550ex-2.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGP8050-EX-DGP8550-EX_3.jpg",
+      "alt": "svg%3E"
+    },
+    {
+      "src": "/images/products/motorola/radio-motorola-dgp8050ex-dgp8550ex-3.jpg",
+      "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGP8050-EX-DGP8550-EX_2.jpg",
+      "alt": "svg%3E"
+    }
+  ]
+}

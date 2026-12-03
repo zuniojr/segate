@@ -1,0 +1,711 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Nav from '../../../components/Nav.astro';
+import Footer from '../../../components/Footer.astro';
+import CtaBanner from '../../../components/CtaBanner.astro';
+import FloatingCTA from '../../../components/FloatingCTA.astro';
+import ProductCard from '../../../components/ProductCard.astro';
+import {
+  CATEGORY_LABELS,
+  getMotorolaProducts,
+  getRelatedMotorolaProducts,
+  type MotorolaProduct,
+} from '../../../utils/motorolaCatalog';
+
+export function getStaticPaths() {
+  const products = getMotorolaProducts();
+  return products.map((product) => ({
+    params: { slug: product.slug },
+    props: { product },
+  }));
+}
+
+interface Props {
+  product: MotorolaProduct;
+}
+
+const { product } = Astro.props;
+const categoryLabel = CATEGORY_LABELS[product.category] ?? product.category;
+const related = getRelatedMotorolaProducts(product, 6);
+const descriptionParagraphs = product.description
+  ? product.description.split(/\n\n+/).map((p) => p.trim()).filter(Boolean)
+  : [];
+
+const quickHighlights = [
+  { label: 'Frequência', value: product.frequencyRange },
+  { label: 'Potência', value: product.power },
+  { label: 'Canais', value: product.channels },
+  { label: 'Modo de Operação', value: product.operationMode },
+  { label: 'Grau de Proteção', value: product.protectionRating },
+  { label: 'Dimensões', value: product.dimensions },
+  { label: 'Peso', value: product.weight },
+].filter((item): item is { label: string; value: string } => Boolean(item.value));
+
+const canonicalHref = `https://www.segateradios.com/produtos/radio-motorola/${product.slug}/`;
+const ogImageUrl = product.mainImage
+  ? `https://www.segateradios.com${product.mainImage}`
+  : 'https://www.segateradios.com/images/hero-radio-tower.jpg';
+
+const productSchema: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: product.name,
+  model: product.model,
+  brand: {
+    '@type': 'Brand',
+    name: product.brand,
+  },
+  category: categoryLabel,
+  url: canonicalHref,
+  ...(product.shortDescription || product.seo?.description
+    ? { description: product.shortDescription || product.seo.description }
+    : {}),
+  ...(product.mainImage ? { image: [ogImageUrl] } : {}),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://www.segateradios.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Rádios Motorola', item: 'https://www.segateradios.com/produtos/radio-motorola/' },
+    { '@type': 'ListItem', position: 3, name: product.name, item: canonicalHref },
+  ],
+};
+---
+
+<Layout
+  title={product.seo?.title || `${product.name} | SEGATE Radiocomunicação`}
+  description={product.seo?.description || product.shortDescription || `${product.name} — especificações técnicas e orçamento na SEGATE Radiocomunicação.`}
+  activePath="/produtos/radio-motorola/"
+  ogImage={ogImageUrl}
+>
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(productSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  </Fragment>
+
+  <Nav slot="nav" activePath="/produtos" />
+
+  <!-- Product Hero -->
+  <section class="pd-hero">
+    <div class="pd-hero-glow" aria-hidden="true"></div>
+    <div class="container pd-hero-inner">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Início</a>
+        <span aria-hidden="true">/</span>
+        <a href="/produtos/radio-motorola/">Rádios Motorola</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{product.name}</span>
+      </nav>
+
+      <div class="pd-badges">
+        <span class="pd-badge-cat">{categoryLabel}</span>
+        <span class="pd-badge-brand">{product.brand} · Modelo {product.model}</span>
+      </div>
+
+      <h1 class="pd-title">{product.name}</h1>
+
+      {product.shortDescription && (
+        <p class="pd-lead">{product.shortDescription}</p>
+      )}
+
+      <div class="pd-hero-actions">
+        <a
+          href="https://bitlybr.net/segate"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary"
+        >
+          <span>{product.quoteButtonText.toUpperCase()}</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+
+        {product.catalogPdf && (
+          <a
+            href={product.catalogPdf}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="12" y1="18" x2="12" y2="12"></line>
+              <polyline points="9 15 12 18 15 15"></polyline>
+            </svg>
+            <span>CATÁLOGO PDF</span>
+          </a>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content (Light Background) -->
+  <section class="pd-main-section">
+    <div class="container">
+      <div class="pd-grid">
+        <!-- Left: Gallery -->
+        <div class="pd-gallery-col">
+          <div class="pd-main-image-card">
+            {product.mainImage ? (
+              <img
+                id="pd-active-image"
+                src={product.mainImage}
+                alt={`${product.name} — vista principal`}
+              />
+            ) : (
+              <div class="pd-no-image">
+                <span>{product.model}</span>
+              </div>
+            )}
+          </div>
+
+          {product.gallery.length > 1 && (
+            <div class="pd-thumbs" role="group" aria-label="Galeria de imagens do produto">
+              {product.gallery.map((img, idx) => (
+                <button
+                  type="button"
+                  class={`pd-thumb-btn ${idx === 0 ? 'active' : ''}`}
+                  data-src={img.src}
+                  data-alt={img.alt || product.name}
+                  aria-label={`Ver imagem ${idx + 1} de ${product.name}`}
+                >
+                  <img src={img.src} alt={img.alt || product.name} loading="lazy" />
+                </button>
+              ))}
+            </div>
+          )}
+
+          {quickHighlights.length > 0 && (
+            <div class="pd-quick-specs">
+              <h2>Destaques Técnicos</h2>
+              <dl class="quick-specs-grid">
+                {quickHighlights.map((item) => (
+                  <div class="qs-item">
+                    <dt>{item.label}</dt>
+                    <dd>{item.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
+        </div>
+
+        <!-- Right: Description, Specs & PDF -->
+        <div class="pd-info-col">
+          {descriptionParagraphs.length > 0 && (
+            <div class="pd-block">
+              <h2>Visão Geral do Equipamento</h2>
+              <div class="pd-description">
+                {descriptionParagraphs.map((paragraph) => (
+                  <p>{paragraph}</p>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {product.technologies.length > 0 && (
+            <div class="pd-block">
+              <h2>Tecnologias e Recursos</h2>
+              <div class="pd-tech-tags">
+                {product.technologies.map((tech) => (
+                  <span class="tech-tag">{tech}</span>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {product.specifications.length > 0 && (
+            <div class="pd-block">
+              <h2>Especificações Técnicas</h2>
+              <div class="pd-specs-table">
+                {product.specifications.map((spec) => (
+                  <div class="spec-row">
+                    <span class="spec-label">{spec.label}</span>
+                    <span class="spec-value">{spec.value}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {product.catalogPdf && (
+            <div class="pd-pdf-card">
+              <div class="pdf-info">
+                <span class="pdf-eyebrow">DOCUMENTAÇÃO TÉCNICA</span>
+                <h3>Catálogo Oficial {product.model} (PDF)</h3>
+                <p>Consulte a ficha técnica completa fornecida pelo fabricante.</p>
+              </div>
+              <a
+                href={product.catalogPdf}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                <span>ABRIR PDF</span>
+              </a>
+            </div>
+          )}
+
+          <div class="pd-quote-box">
+            <div>
+              <h3>Solicite uma proposta para sua equipe</h3>
+              <p>Dimensionamos a quantidade de rádios, acessórios e repetidoras conforme o seu ambiente operacional.</p>
+            </div>
+            <a
+              href="https://bitlybr.net/segate"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary"
+            >
+              <span>{product.contactButtonText.toUpperCase()}</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Products -->
+  {related.length > 0 && (
+    <section class="pd-related-section">
+      <div class="container">
+        <div class="related-head">
+          <div>
+            <span class="eyebrow-label">CONTINUE EXPLORANDO</span>
+            <h2 class="section-headline">
+              Produtos <span class="highlight">Relacionados</span>
+            </h2>
+          </div>
+          <a href="/produtos/radio-motorola/" class="btn-secondary">
+            VER TODOS OS MODELOS
+          </a>
+        </div>
+
+        <div class="related-grid">
+          {related.map((rel) => (
+            <ProductCard product={rel} theme="dark" />
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <CtaBanner />
+  <Footer slot="footer" />
+  <FloatingCTA />
+</Layout>
+
+<script>
+  const activeImg = document.getElementById('pd-active-image') as HTMLImageElement | null;
+  const thumbBtns = document.querySelectorAll<HTMLButtonElement>('.pd-thumb-btn');
+
+  thumbBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (!activeImg) return;
+      const src = btn.dataset.src;
+      const alt = btn.dataset.alt;
+      if (src) activeImg.src = src;
+      if (alt) activeImg.alt = alt;
+      thumbBtns.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+
+<style>
+  .pd-hero {
+    padding: 8.5rem 0 4rem;
+    background: radial-gradient(circle at 65% 30%, #001a4d 0%, #00081f 65%);
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .pd-hero-glow {
+    position: absolute;
+    top: 10%;
+    right: 12%;
+    width: 440px;
+    height: 440px;
+    background: radial-gradient(circle, rgba(0, 102, 255, 0.22) 0%, transparent 70%);
+    filter: blur(65px);
+    pointer-events: none;
+  }
+
+  .pd-hero-inner {
+    position: relative;
+    z-index: 10;
+    max-width: 900px;
+  }
+
+  .breadcrumbs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-family: 'Sora', sans-serif;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.65);
+    margin-bottom: 1.5rem;
+  }
+
+  .breadcrumbs a {
+    color: rgba(255, 255, 255, 0.82);
+    text-decoration: none;
+  }
+
+  .breadcrumbs a:hover,
+  .breadcrumbs a:focus-visible {
+    color: #479bff;
+    text-decoration: underline;
+  }
+
+  .pd-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .pd-badge-cat {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: #0066ff;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+  }
+
+  .pd-badge-brand {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #93c5fd;
+  }
+
+  .pd-title {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: #ffffff;
+    margin-bottom: 1.1rem;
+  }
+
+  .pd-lead {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.78);
+    max-width: 720px;
+    margin-bottom: 2rem;
+  }
+
+  .pd-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  /* Main Light Section */
+  .pd-main-section {
+    padding: 4.5rem 0 5.5rem;
+    background: #ffffff;
+    color: #0b1d3a;
+  }
+
+  .pd-grid {
+    display: grid;
+    grid-template-columns: 440px 1fr;
+    gap: 3.5rem;
+    align-items: flex-start;
+  }
+
+  .pd-main-image-card {
+    background: #ffffff;
+    border: 1px solid rgba(11, 29, 58, 0.12);
+    border-radius: 18px;
+    padding: 2rem;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 14px 36px rgba(11, 29, 58, 0.08);
+  }
+
+  .pd-main-image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .pd-no-image {
+    width: 100%;
+    height: 100%;
+    background: #f1f5f9;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Sora', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #0b1d3a;
+  }
+
+  .pd-thumbs {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+  }
+
+  .pd-thumb-btn {
+    width: 72px;
+    height: 72px;
+    padding: 6px;
+    background: #ffffff;
+    border: 2px solid rgba(11, 29, 58, 0.12);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+  }
+
+  .pd-thumb-btn.active,
+  .pd-thumb-btn:hover {
+    border-color: #0066ff;
+  }
+
+  .pd-thumb-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .pd-quick-specs {
+    margin-top: 1.75rem;
+    background: #f8fafc;
+    border: 1px solid rgba(11, 29, 58, 0.1);
+    border-radius: 16px;
+    padding: 1.5rem;
+  }
+
+  .pd-quick-specs h2 {
+    font-size: 1rem;
+    color: #0b1d3a;
+    margin-bottom: 1rem;
+  }
+
+  .quick-specs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .qs-item dt {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #0066ff;
+    margin-bottom: 0.2rem;
+  }
+
+  .qs-item dd {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: #0b1d3a;
+    margin: 0;
+  }
+
+  .pd-info-col {
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+  }
+
+  .pd-block h2 {
+    font-size: 1.35rem;
+    color: #0b1d3a;
+    margin-bottom: 1rem;
+  }
+
+  .pd-description p {
+    font-size: 0.96rem;
+    line-height: 1.75;
+    color: #334155;
+    margin-bottom: 1rem;
+  }
+
+  .pd-description p:last-child {
+    margin-bottom: 0;
+  }
+
+  .pd-tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  .tech-tag {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #0047ba;
+    background: #eff6ff;
+    border: 1px solid rgba(0, 102, 255, 0.25);
+    padding: 0.4rem 0.9rem;
+    border-radius: 8px;
+  }
+
+  .pd-specs-table {
+    border: 1px solid rgba(11, 29, 58, 0.12);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+
+  .spec-row {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 1rem;
+    padding: 0.95rem 1.25rem;
+    border-bottom: 1px solid rgba(11, 29, 58, 0.08);
+    background: #ffffff;
+  }
+
+  .spec-row:nth-child(even) {
+    background: #f8fafc;
+  }
+
+  .spec-row:last-child {
+    border-bottom: none;
+  }
+
+  .spec-label {
+    font-family: 'Sora', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #0b1d3a;
+  }
+
+  .spec-value {
+    font-size: 0.88rem;
+    color: #334155;
+  }
+
+  .pd-pdf-card,
+  .pd-quote-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 1.5rem 1.75rem;
+    border-radius: 16px;
+  }
+
+  .pd-pdf-card {
+    background: #eff6ff;
+    border: 1px solid rgba(0, 102, 255, 0.25);
+  }
+
+  .pdf-eyebrow {
+    display: block;
+    font-family: 'Sora', sans-serif;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #0066ff;
+    margin-bottom: 0.25rem;
+  }
+
+  .pd-pdf-card h3,
+  .pd-quote-box h3 {
+    font-size: 1.05rem;
+    color: #0b1d3a;
+    margin-bottom: 0.25rem;
+  }
+
+  .pd-pdf-card p,
+  .pd-quote-box p {
+    font-size: 0.84rem;
+    color: #475569;
+    margin: 0;
+  }
+
+  .pd-quote-box {
+    background: #0b1d3a;
+    color: #ffffff;
+  }
+
+  .pd-quote-box h3 {
+    color: #ffffff;
+  }
+
+  .pd-quote-box p {
+    color: rgba(255, 255, 255, 0.76);
+  }
+
+  /* Related Section */
+  .pd-related-section {
+    padding: 5.5rem 0;
+    background: #00081f;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .related-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+  }
+
+  .related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+  }
+
+  @media (max-width: 1024px) {
+    .pd-grid {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+    .pd-main-image-card {
+      max-width: 440px;
+      margin: 0 auto;
+    }
+    .related-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 680px) {
+    .spec-row {
+      grid-template-columns: 1fr;
+      gap: 0.35rem;
+    }
+    .pd-pdf-card,
+    .pd-quote-box {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .quick-specs-grid {
+      grid-template-columns: 1fr;
+    }
+    .related-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
