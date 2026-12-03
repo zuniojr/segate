@@ -76,7 +76,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-rav50/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-rav50/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/rva50.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-rav50.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -104,7 +104,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:56.079Z",
+  "collectedAt": "2026-12-03T00:31:01.832Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-rav50-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/RVA50.jpg",
@@ -114,5 +114,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/RVA50.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/rva50.pdf"
 }

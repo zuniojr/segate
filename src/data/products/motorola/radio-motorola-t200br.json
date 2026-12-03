@@ -71,7 +71,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/motorola/radfio-motorola-t200br/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-t200br/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/T200.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-t200br.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -99,7 +99,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:14:01.443Z",
+  "collectedAt": "2026-12-03T00:31:09.370Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-t200br-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/01-1.jpg",
@@ -124,5 +124,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/03.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/T200.pdf"
 }

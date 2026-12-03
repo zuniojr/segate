@@ -86,7 +86,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dem-300/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dem-300/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/dem300.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-dem-300.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -114,7 +114,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:57.119Z",
+  "collectedAt": "2026-12-03T00:31:03.379Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-dem-300-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DEM300-1.jpg",
@@ -124,5 +124,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DEM300-1.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/dem300.pdf"
 }

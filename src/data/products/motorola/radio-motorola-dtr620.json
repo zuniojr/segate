@@ -76,7 +76,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dtr620/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dtr620/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/DTR-620.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-dtr620.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -104,7 +104,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:54.510Z",
+  "collectedAt": "2026-12-03T00:30:59.530Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-dtr620-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DTR620-1.jpg",
@@ -114,5 +114,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DTR620-1.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/DTR-620.pdf"
 }

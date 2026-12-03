@@ -6,6 +6,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'src', 'data', 'products', 'motorola');
 const IMAGES_DIR = path.join(ROOT_DIR, 'public', 'images', 'products', 'motorola');
+const PDFS_DIR = path.join(ROOT_DIR, 'public', 'pdf', 'motorola');
 const REPORT_PATH = path.join(ROOT_DIR, 'scripts', 'last-import-report.json');
 
 const CATEGORY_URL = 'https://www.stocktotal.com.br/produtos/radio-motorola/';
@@ -624,6 +625,63 @@ async function downloadProductImages(product, existingData) {
   };
 }
 
+async function downloadProductPdf(product, existingData) {
+  const remotePdf = product.catalogPdf;
+  if (!remotePdf) {
+    return { catalogPdf: null, catalogPdfSourceUrl: null };
+  }
+
+  let resolvedRemotePdf = remotePdf.trim();
+  if (resolvedRemotePdf.startsWith('/')) {
+    resolvedRemotePdf = `https://www.stocktotal.com.br${resolvedRemotePdf}`;
+  }
+
+  const fileName = `${product.slug}.pdf`;
+  const destPath = path.join(PDFS_DIR, fileName);
+  const publicPath = `/pdf/motorola/${fileName}`;
+
+  let alreadyExists = false;
+  if (
+    existingData?.catalogPdf === publicPath &&
+    existingData?.catalogPdfSourceUrl === resolvedRemotePdf
+  ) {
+    try {
+      const stat = await fs.stat(destPath);
+      if (stat.size > 0) alreadyExists = true;
+    } catch {
+      alreadyExists = false;
+    }
+  }
+
+  if (!alreadyExists) {
+    try {
+      await sleep(100);
+      const res = await fetchWithTimeout(resolvedRemotePdf);
+      if (res.ok) {
+        const buf = Buffer.from(await res.arrayBuffer());
+        if (buf.length > 0) {
+          await fs.writeFile(destPath, buf);
+          return {
+            catalogPdf: publicPath,
+            catalogPdfSourceUrl: resolvedRemotePdf,
+          };
+        }
+      }
+    } catch {
+      // Fallback below if download fails
+    }
+    return {
+      catalogPdf: resolvedRemotePdf,
+      catalogPdfSourceUrl: resolvedRemotePdf,
+    };
+  }
+
+  return {
+    catalogPdf: publicPath,
+    catalogPdfSourceUrl: resolvedRemotePdf,
+  };
+}
+
 async function main() {
   console.log('=== SEGATE | Importador de Produtos Motorola (StockTotal) ===');
   const robots = await checkRobotsTxt();
@@ -635,6 +693,7 @@ async function main() {
 
   await fs.mkdir(DATA_DIR, { recursive: true });
   await fs.mkdir(IMAGES_DIR, { recursive: true });
+  await fs.mkdir(PDFS_DIR, { recursive: true });
 
   console.log(`Acessando categoria principal: ${CATEGORY_URL}`);
   const catRes = await fetchWithTimeout(CATEGORY_URL);
@@ -696,6 +755,7 @@ async function main() {
       }
 
       const imageResult = await downloadProductImages(parsed, existingData);
+      const pdfResult = await downloadProductPdf(parsed, existingData);
 
       // Remove internal temp fields before saving
       delete parsed._remoteImages;
@@ -704,6 +764,7 @@ async function main() {
       const finalProduct = {
         ...parsed,
         ...imageResult,
+        ...pdfResult,
       };
 
       await fs.writeFile(jsonPath, JSON.stringify(finalProduct, null, 2) + '\n', 'utf-8');

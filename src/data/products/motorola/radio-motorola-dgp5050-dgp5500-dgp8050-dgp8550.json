@@ -111,7 +111,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/dgp5050-5550-8050-8550.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -139,7 +139,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:52.427Z",
+  "collectedAt": "2026-12-03T00:30:56.509Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-dgp5050-dgp5500-dgp8050-dgp8550-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGP5050-DGP5500-DGP8050-DGP8550_01.jpg",
@@ -174,5 +174,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGP5050-DGP5500-DGP8050-DGP8550_06.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/dgp5050-5550-8050-8550.pdf"
 }

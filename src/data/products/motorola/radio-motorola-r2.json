@@ -109,7 +109,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-r2/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-r2/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/R2.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-r2.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -137,7 +137,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:51.364Z",
+  "collectedAt": "2026-12-03T00:30:54.572Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-r2-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/R2_01.jpg",
@@ -162,5 +162,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/R2_02.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/R2.pdf"
 }

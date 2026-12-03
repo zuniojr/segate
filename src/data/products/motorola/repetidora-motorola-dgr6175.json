@@ -47,7 +47,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/repetidora-motorola-dgr6175/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/repetidora-motorola-dgr6175/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/DGR-6175.pdf",
+  "catalogPdf": "/pdf/motorola/repetidora-motorola-dgr6175.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -75,7 +75,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:14:00.214Z",
+  "collectedAt": "2026-12-03T00:31:07.920Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/repetidora-motorola-dgr6175-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGR6175.jpg",
@@ -90,5 +90,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGR6175-2.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/DGR-6175.pdf"
 }

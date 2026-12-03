@@ -44,6 +44,7 @@ export interface MotorolaProduct {
   sourceUrl: string;
   canonicalUrl: string;
   catalogPdf: string | null;
+  catalogPdfSourceUrl?: string | null;
   contactButtonText: string;
   quoteButtonText: string;
   breadcrumbs: ProductBreadcrumb[];

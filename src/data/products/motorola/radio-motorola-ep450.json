@@ -128,7 +128,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-ep450/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-ep450/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/EP-450.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-ep450.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -156,7 +156,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:55.556Z",
+  "collectedAt": "2026-12-03T00:31:01.091Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-ep450-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/EP450-1.jpg",
@@ -166,5 +166,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/EP450-1.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/EP-450.pdf"
 }

@@ -121,7 +121,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgp8050ex-dgp8550ex/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgp8050ex-dgp8550ex/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/DGP8050EX-DGP-8550EX.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-dgp8050ex-dgp8550ex.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -149,7 +149,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:52.948Z",
+  "collectedAt": "2026-12-03T00:30:57.249Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-dgp8050ex-dgp8550ex-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGP8050-EX-DGP8550-EX_1.jpg",
@@ -169,5 +169,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGP8050-EX-DGP8550-EX_2.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/DGP8050EX-DGP-8550EX.pdf"
 }

@@ -90,7 +90,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgm5000-dgm8000/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgm5000-dgm8000/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/DGM5000-5500.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-dgm5000-dgm8000.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -118,7 +118,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:58.666Z",
+  "collectedAt": "2026-12-03T00:31:05.708Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-dgm5000-dgm8000-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGM5000_DGM8000_1.jpg",
@@ -133,5 +133,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGM5000_DGM8000_2.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/DGM5000-5500.pdf"
 }

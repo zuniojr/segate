@@ -106,7 +106,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgm5500-dgm8500/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dgm5500-dgm8500/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/DGM5000-5500.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-dgm5500-dgm8500.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -134,7 +134,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:59.182Z",
+  "collectedAt": "2026-12-03T00:31:06.438Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-dgm5500-dgm8500-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGM5500_DGM8500_1.jpg",
@@ -149,5 +149,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DGM5500_DGM8500_2.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/DGM5000-5500.pdf"
 }

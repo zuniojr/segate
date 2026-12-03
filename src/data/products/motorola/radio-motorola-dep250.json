@@ -83,7 +83,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dep250/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-dep250/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/dep250.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-dep250.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -111,7 +111,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:50.272Z",
+  "collectedAt": "2026-12-03T00:30:52.866Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-dep250-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DEP250.jpg",
@@ -121,5 +121,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/DEP250.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/dep250.pdf"
 }

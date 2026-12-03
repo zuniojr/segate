@@ -99,7 +99,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-slr5100/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-slr5100/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/SLR5100.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-slr5100.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -127,7 +127,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:59.698Z",
+  "collectedAt": "2026-12-03T00:31:07.178Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-slr5100-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/SLR5100-1.jpg",
@@ -137,5 +137,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/07/SLR5100-1.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/SLR5100.pdf"
 }

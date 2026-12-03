@@ -104,7 +104,7 @@
   ],
   "sourceUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-r7/",
   "canonicalUrl": "https://www.stocktotal.com.br/produtos/radio-motorola/radio-motorola-r7/",
-  "catalogPdf": "https://www.stocktotal.com.br/pdf/motorola/R7.pdf",
+  "catalogPdf": "/pdf/motorola/radio-motorola-r7.pdf",
   "contactButtonText": "Falar com especialista",
   "quoteButtonText": "Solicitar orçamento",
   "breadcrumbs": [
@@ -132,7 +132,7 @@
       "SEGATE"
     ]
   },
-  "collectedAt": "2026-12-03T00:13:51.901Z",
+  "collectedAt": "2026-12-03T00:30:55.668Z",
   "collectionStatus": "ok",
   "mainImage": "/images/products/motorola/radio-motorola-r7-1.jpg",
   "mainImageSourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/R7_01.jpg",
@@ -162,5 +162,6 @@
       "sourceUrl": "https://www.stocktotal.com.br/wp-content/uploads/2024/08/R7_05.jpg",
       "alt": "svg%3E"
     }
-  ]
+  ],
+  "catalogPdfSourceUrl": "https://www.stocktotal.com.br/pdf/motorola/R7.pdf"
 }
